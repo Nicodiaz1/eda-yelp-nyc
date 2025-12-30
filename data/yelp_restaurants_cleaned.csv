@@ -1,0 +1,453 @@
+id,name,alias,rating,review_count,price,distance,location_city,location_state,category_title,category_alias,price_original,distance_km,price_range,popularidad,calidad
+zRXMvxUX_rOliKZPpkWi_g,Valerie,valerie-new-york,4.2,1323,2.0,5758.012347666175,New York,NY,New American,newamerican,$$,5.76,Moderado,Muy Alta,Excelente
+zRXMvxUX_rOliKZPpkWi_g,Valerie,valerie-new-york,4.2,1323,2.0,5758.012347666175,New York,NY,Cocktail Bars,cocktailbars,$$,5.76,Moderado,Muy Alta,Excelente
+gZz9A8k8ORC_xl0aHxtY4w,Monkey Bar,monkey-bar-new-york-4,4.3,396,,6297.867998400339,New York,NY,American,tradamerican,,6.3,,Muy Alta,Excelente
+gZz9A8k8ORC_xl0aHxtY4w,Monkey Bar,monkey-bar-new-york-4,4.3,396,,6297.867998400339,New York,NY,Bars,bars,,6.3,,Muy Alta,Excelente
+DEp-9JVnKN7eTb9A_mUlfA,Zou Zou’s,zou-zou-s-new-york-3,4.2,558,3.0,5290.268089396469,New York,NY,Mediterranean,mediterranean,$$$,5.29,Caro,Muy Alta,Excelente
+DEp-9JVnKN7eTb9A_mUlfA,Zou Zou’s,zou-zou-s-new-york-3,4.2,558,3.0,5290.268089396469,New York,NY,Cocktail Bars,cocktailbars,$$$,5.29,Caro,Muy Alta,Excelente
+DEp-9JVnKN7eTb9A_mUlfA,Zou Zou’s,zou-zou-s-new-york-3,4.2,558,3.0,5290.268089396469,New York,NY,New American,newamerican,$$$,5.29,Caro,Muy Alta,Excelente
+qEe7nIhPfEL6L0-VYhWRrA,Raku,raku-new-york-6,4.5,1142,2.0,2511.9975195227316,New York,NY,Japanese,japanese,$$,2.51,Moderado,Muy Alta,Excelente
+qEe7nIhPfEL6L0-VYhWRrA,Raku,raku-new-york-6,4.5,1142,2.0,2511.9975195227316,New York,NY,Noodles,noodles,$$,2.51,Moderado,Muy Alta,Excelente
+mNeyjjcfrXdGf_mCyoolkw,Lola's,lolas-new-york,4.6,77,,4400.4181370980095,New York,NY,New American,newamerican,,4.4,,Alta,Excelente
+8YWLuLUKj0t_0_Xv06UUtw,Ye's Apothecary,yes-apothecary-new-york-6,4.6,1022,2.0,1591.3798693136603,New York,NY,Szechuan,szechuan,$$,1.59,Moderado,Muy Alta,Excelente
+8YWLuLUKj0t_0_Xv06UUtw,Ye's Apothecary,yes-apothecary-new-york-6,4.6,1022,2.0,1591.3798693136603,New York,NY,Speakeasies,speakeasies,$$,1.59,Moderado,Muy Alta,Excelente
+4DInnPhOyvXFbYpUdO0SMQ,Antidote,antidote-brooklyn-2,4.6,618,2.0,2613.4542446200444,Brooklyn,NY,Cocktail Bars,cocktailbars,$$,2.61,Moderado,Muy Alta,Excelente
+4DInnPhOyvXFbYpUdO0SMQ,Antidote,antidote-brooklyn-2,4.6,618,2.0,2613.4542446200444,Brooklyn,NY,Dim Sum,dimsum,$$,2.61,Moderado,Muy Alta,Excelente
+4DInnPhOyvXFbYpUdO0SMQ,Antidote,antidote-brooklyn-2,4.6,618,2.0,2613.4542446200444,Brooklyn,NY,Szechuan,szechuan,$$,2.61,Moderado,Muy Alta,Excelente
+h37t9rA06Sr4EetJjKrfzw,Don Angie,don-angie-new-york,4.5,1086,3.0,3646.541688095945,New York,NY,Italian,italian,$$$,3.65,Caro,Muy Alta,Excelente
+h37t9rA06Sr4EetJjKrfzw,Don Angie,don-angie-new-york,4.5,1086,3.0,3646.541688095945,New York,NY,New American,newamerican,$$$,3.65,Caro,Muy Alta,Excelente
+ysqgdbSrezXgVwER2kQWKA,Juliana's,julianas-brooklyn-3,4.4,2948,2.0,318.8762608116642,Brooklyn,NY,Pizza,pizza,$$,0.32,Moderado,Muy Alta,Excelente
+1VTv1wBwzzcD9k7qxC7L2g,The Parlour Room,the-parlour-room-new-york,4.3,261,2.0,5055.401491733891,New York,NY,Cocktail Bars,cocktailbars,$$,5.06,Moderado,Muy Alta,Excelente
+1VTv1wBwzzcD9k7qxC7L2g,The Parlour Room,the-parlour-room-new-york,4.3,261,2.0,5055.401491733891,New York,NY,Seafood,seafood,$$,5.06,Moderado,Muy Alta,Excelente
+1VTv1wBwzzcD9k7qxC7L2g,The Parlour Room,the-parlour-room-new-york,4.3,261,2.0,5055.401491733891,New York,NY,Tapas/Small Plates,tapasmallplates,$$,5.06,Moderado,Muy Alta,Excelente
+xuYMFNhmafQIxZAT1YL8BA,Frita Batidos Brooklyn,frita-batidos-brooklyn-brooklyn,4.4,13,,2409.3340046694807,Brooklyn,NY,Burgers,burgers,,2.41,,Media,Excelente
+zKL2HWfbkPvntdlO9aIECg,Limusina,limusina-new-york,4.4,42,,5409.330028320684,New York,NY,Mexican,mexican,,5.41,,Media,Excelente
+zKL2HWfbkPvntdlO9aIECg,Limusina,limusina-new-york,4.4,42,,5409.330028320684,New York,NY,Cocktail Bars,cocktailbars,,5.41,,Media,Excelente
+__EvomQ2tE1NtkWn32WEXg,Au Cheval,au-cheval-new-york-7,4.3,1303,3.0,1541.6574236538356,New York,NY,Burgers,burgers,$$$,1.54,Caro,Muy Alta,Excelente
+__EvomQ2tE1NtkWn32WEXg,Au Cheval,au-cheval-new-york-7,4.3,1303,3.0,1541.6574236538356,New York,NY,New American,newamerican,$$$,1.54,Caro,Muy Alta,Excelente
+__EvomQ2tE1NtkWn32WEXg,Au Cheval,au-cheval-new-york-7,4.3,1303,3.0,1541.6574236538356,New York,NY,Cocktail Bars,cocktailbars,$$$,1.54,Caro,Muy Alta,Excelente
+klAhw3xLQi9GF1tf_HnS7w,Izakaya MEW,izakaya-mew-new-york-3,4.3,3251,2.0,5004.54792484731,New York,NY,Tapas Bars,tapas,$$,5.0,Moderado,Muy Alta,Excelente
+klAhw3xLQi9GF1tf_HnS7w,Izakaya MEW,izakaya-mew-new-york-3,4.3,3251,2.0,5004.54792484731,New York,NY,Sushi Bars,sushi,$$,5.0,Moderado,Muy Alta,Excelente
+klAhw3xLQi9GF1tf_HnS7w,Izakaya MEW,izakaya-mew-new-york-3,4.3,3251,2.0,5004.54792484731,New York,NY,Izakaya,izakaya,$$,5.0,Moderado,Muy Alta,Excelente
+-Gc5sTFxoXM3Tiv_dkSJZg,Cecconi's Dumbo,cecconis-dumbo-brooklyn,3.5,1272,3.0,301.85186918146724,Brooklyn,NY,Italian,italian,$$$,0.3,Caro,Muy Alta,Media
+YvWQMlMjtYmVmheH97tTlQ,Crab House NYC,crab-house-nyc-new-york-3,4.4,1331,4.0,6358.45658917041,New York,NY,Buffets,buffets,$$$$,6.36,Muy Caro,Muy Alta,Excelente
+YvWQMlMjtYmVmheH97tTlQ,Crab House NYC,crab-house-nyc-new-york-3,4.4,1331,4.0,6358.45658917041,New York,NY,Seafood,seafood,$$$$,6.36,Muy Caro,Muy Alta,Excelente
+YvWQMlMjtYmVmheH97tTlQ,Crab House NYC,crab-house-nyc-new-york-3,4.4,1331,4.0,6358.45658917041,New York,NY,Cajun/Creole,cajun,$$$$,6.36,Muy Caro,Muy Alta,Excelente
+56qlj1cYlqNzmG0xllGg-w,Westville Dumbo,westville-dumbo-brooklyn-3,4.2,468,2.0,565.0603682580958,Brooklyn,NY,Comfort Food,comfortfood,$$,0.57,Moderado,Muy Alta,Excelente
+56qlj1cYlqNzmG0xllGg-w,Westville Dumbo,westville-dumbo-brooklyn-3,4.2,468,2.0,565.0603682580958,Brooklyn,NY,American,tradamerican,$$,0.57,Moderado,Muy Alta,Excelente
+56qlj1cYlqNzmG0xllGg-w,Westville Dumbo,westville-dumbo-brooklyn-3,4.2,468,2.0,565.0603682580958,Brooklyn,NY,Salad,salad,$$,0.57,Moderado,Muy Alta,Excelente
+-_J1rWztwR5fXFSqC6yPDg,Elephant District,elephant-district-brooklyn,4.6,135,,289.2268916807466,Brooklyn,NY,Thai,thai,,0.29,,Alta,Excelente
+lynQoI3w_pzYfHGeuUU-Qg,Shu Jiao Fu Zhou,shu-jiao-fu-zhou-new-york-2,4.5,1668,1.0,1332.0681618970148,New York,NY,Chinese,chinese,$,1.33,Económico,Muy Alta,Excelente
+Ms3CAGddVbgetiQrpzqxPQ,Hometown Bar-B-Que,hometown-bar-b-que-brooklyn-3,4.0,1787,2.0,3872.039708386493,Brooklyn,NY,Barbeque,bbq,$$,3.87,Moderado,Muy Alta,Buena
+Ms3CAGddVbgetiQrpzqxPQ,Hometown Bar-B-Que,hometown-bar-b-que-brooklyn-3,4.0,1787,2.0,3872.039708386493,Brooklyn,NY,Smokehouse,smokehouse,$$,3.87,Moderado,Muy Alta,Buena
+qm1J_dPA5IHij1oAnoZwHw,nonono,nonono-new-york-6,4.3,1363,3.0,4503.310840858355,New York,NY,Izakaya,izakaya,$$$,4.5,Caro,Muy Alta,Excelente
+qm1J_dPA5IHij1oAnoZwHw,nonono,nonono-new-york-6,4.3,1363,3.0,4503.310840858355,New York,NY,Cocktail Bars,cocktailbars,$$$,4.5,Caro,Muy Alta,Excelente
+VmgvCsAP6vZ3DL1mw8ugWQ,Osteria Del Porto,osteria-del-porto-new-york,4.3,105,3.0,740.0076067300098,New York,NY,Italian,italian,$$$,0.74,Caro,Alta,Excelente
+VmgvCsAP6vZ3DL1mw8ugWQ,Osteria Del Porto,osteria-del-porto-new-york,4.3,105,3.0,740.0076067300098,New York,NY,Wine Bars,wine_bars,$$$,0.74,Caro,Alta,Excelente
+OCTiJwvjoK81WoDwsTkFvA,Paesano of Mulberry Street,paesano-of-mulberry-street-new-york,4.1,1711,2.0,1471.1783179853867,New York,NY,Italian,italian,$$,1.47,Moderado,Muy Alta,Excelente
+OCTiJwvjoK81WoDwsTkFvA,Paesano of Mulberry Street,paesano-of-mulberry-street-new-york,4.1,1711,2.0,1471.1783179853867,New York,NY,Salad,salad,$$,1.47,Moderado,Muy Alta,Excelente
+OCTiJwvjoK81WoDwsTkFvA,Paesano of Mulberry Street,paesano-of-mulberry-street-new-york,4.1,1711,2.0,1471.1783179853867,New York,NY,Seafood,seafood,$$,1.47,Moderado,Muy Alta,Excelente
+LkV96_buOU_n0br4SBO57w,Ci Siamo,ci-siamo-new-york-5,4.4,745,3.0,5221.626095558641,New York,NY,Italian,italian,$$$,5.22,Caro,Muy Alta,Excelente
+LkV96_buOU_n0br4SBO57w,Ci Siamo,ci-siamo-new-york-5,4.4,745,3.0,5221.626095558641,New York,NY,Bars,bars,$$$,5.22,Caro,Muy Alta,Excelente
+LkV96_buOU_n0br4SBO57w,Ci Siamo,ci-siamo-new-york-5,4.4,745,3.0,5221.626095558641,New York,NY,Pizza,pizza,$$$,5.22,Caro,Muy Alta,Excelente
+IA3EQ0Ilx0yI7dNYnq-YGQ,Salma,salma-new-york,4.5,240,2.0,2899.804038855738,New York,NY,Lebanese,lebanese,$$,2.9,Moderado,Muy Alta,Excelente
+IA3EQ0Ilx0yI7dNYnq-YGQ,Salma,salma-new-york,4.5,240,2.0,2899.804038855738,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,2.9,Moderado,Muy Alta,Excelente
+IA3EQ0Ilx0yI7dNYnq-YGQ,Salma,salma-new-york,4.5,240,2.0,2899.804038855738,New York,NY,Sandwiches,sandwiches,$$,2.9,Moderado,Muy Alta,Excelente
+Sp-vnk-waTvKblG_88M4TA,Trapizzino,trapizzino-new-york,4.4,373,2.0,1707.8327257328556,New York,NY,Italian,italian,$$,1.71,Moderado,Muy Alta,Excelente
+Sp-vnk-waTvKblG_88M4TA,Trapizzino,trapizzino-new-york,4.4,373,2.0,1707.8327257328556,New York,NY,Wine Bars,wine_bars,$$,1.71,Moderado,Muy Alta,Excelente
+Sp-vnk-waTvKblG_88M4TA,Trapizzino,trapizzino-new-york,4.4,373,2.0,1707.8327257328556,New York,NY,Cocktail Bars,cocktailbars,$$,1.71,Moderado,Muy Alta,Excelente
+n7hfvvUtzeaLwKCGVegALQ,Konban,konban-new-york,4.4,436,,4101.874755551956,New York,NY,Izakaya,izakaya,,4.1,,Muy Alta,Excelente
+0CjK3esfpFcxIopebzjFxA,Joe's Shanghai,joes-shanghai-new-york-2,3.8,7621,2.0,1143.4057924396468,New York,NY,Shanghainese,shanghainese,$$,1.14,Moderado,Muy Alta,Buena
+0CjK3esfpFcxIopebzjFxA,Joe's Shanghai,joes-shanghai-new-york-2,3.8,7621,2.0,1143.4057924396468,New York,NY,Seafood,seafood,$$,1.14,Moderado,Muy Alta,Buena
+0CjK3esfpFcxIopebzjFxA,Joe's Shanghai,joes-shanghai-new-york-2,3.8,7621,2.0,1143.4057924396468,New York,NY,Noodles,noodles,$$,1.14,Moderado,Muy Alta,Buena
+ePJlqiIhoVKIJW69IE53rg,Botte Brooklyn,botte-brooklyn-brooklyn,4.3,137,,1554.0998721586684,Brooklyn,NY,Italian,italian,,1.55,,Alta,Excelente
+ePJlqiIhoVKIJW69IE53rg,Botte Brooklyn,botte-brooklyn-brooklyn,4.3,137,,1554.0998721586684,Brooklyn,NY,Pizza,pizza,,1.55,,Alta,Excelente
+8bIXIStb1SVu1sXYfcMH5g,Little Ruby's East Village,rubys-cafe-east-village-new-york-2,4.4,553,2.0,2882.0944126126074,New York,NY,Australian,australian,$$,2.88,Moderado,Muy Alta,Excelente
+8bIXIStb1SVu1sXYfcMH5g,Little Ruby's East Village,rubys-cafe-east-village-new-york-2,4.4,553,2.0,2882.0944126126074,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,2.88,Moderado,Muy Alta,Excelente
+8bIXIStb1SVu1sXYfcMH5g,Little Ruby's East Village,rubys-cafe-east-village-new-york-2,4.4,553,2.0,2882.0944126126074,New York,NY,Burgers,burgers,$$,2.88,Moderado,Muy Alta,Excelente
+Z-QmxQZAJEy5GXqA82Bemw,Da Toscano,da-toscano-new-york,4.6,234,,2836.0740169335445,New York,NY,Italian,italian,,2.84,,Muy Alta,Excelente
+R3fMQtSL0MrMUyW_Q32oNw,NAYA,naya-new-york-58,4.2,206,1.0,1585.7246722348953,New York,NY,Middle Eastern,mideastern,$,1.59,Económico,Muy Alta,Excelente
+R3fMQtSL0MrMUyW_Q32oNw,NAYA,naya-new-york-58,4.2,206,1.0,1585.7246722348953,New York,NY,Mediterranean,mediterranean,$,1.59,Económico,Muy Alta,Excelente
+d7pLL2k__WFcqtQ3cqfpHw,Moono,moono-new-york,4.3,274,,4636.95728416305,New York,NY,Korean,korean,,4.64,,Muy Alta,Excelente
+xxiV3-0t_gO1Ojo3xo73TQ,Vineapple,vineapple-brooklyn-4,4.3,208,2.0,802.8142681197373,Brooklyn,NY,Italian,italian,$$,0.8,Moderado,Muy Alta,Excelente
+xxiV3-0t_gO1Ojo3xo73TQ,Vineapple,vineapple-brooklyn-4,4.3,208,2.0,802.8142681197373,Brooklyn,NY,Cocktail Bars,cocktailbars,$$,0.8,Moderado,Muy Alta,Excelente
+xxiV3-0t_gO1Ojo3xo73TQ,Vineapple,vineapple-brooklyn-4,4.3,208,2.0,802.8142681197373,Brooklyn,NY,Breakfast & Brunch,breakfast_brunch,$$,0.8,Moderado,Muy Alta,Excelente
+q2Vq56jenOx8cXD2fCupYg,Leitao,leitao-new-york-3,4.7,270,3.0,3424.082545119317,New York,NY,Portuguese,portuguese,$$$,3.42,Caro,Muy Alta,Excelente
+q2Vq56jenOx8cXD2fCupYg,Leitao,leitao-new-york-3,4.7,270,3.0,3424.082545119317,New York,NY,Cocktail Bars,cocktailbars,$$$,3.42,Caro,Muy Alta,Excelente
+q2Vq56jenOx8cXD2fCupYg,Leitao,leitao-new-york-3,4.7,270,3.0,3424.082545119317,New York,NY,"Beer, Wine & Spirits",beer_and_wine,$$$,3.42,Caro,Muy Alta,Excelente
+JFmWkslCGTeuwC_Yews4-Q,Carlotto,carlotto-new-york,4.4,123,,3589.6966755725043,New York,NY,Italian,italian,,3.59,,Alta,Excelente
+JFmWkslCGTeuwC_Yews4-Q,Carlotto,carlotto-new-york,4.4,123,,3589.6966755725043,New York,NY,Wine Bars,wine_bars,,3.59,,Alta,Excelente
+JFmWkslCGTeuwC_Yews4-Q,Carlotto,carlotto-new-york,4.4,123,,3589.6966755725043,New York,NY,Cocktail Bars,cocktailbars,,3.59,,Alta,Excelente
+uLWFI7kseoU98qHiGWVgsg,Tara Mór,tara-mór-new-york-6,4.3,308,,4765.712537678555,New York,NY,Cocktail Bars,cocktailbars,,4.77,,Muy Alta,Excelente
+uLWFI7kseoU98qHiGWVgsg,Tara Mór,tara-mór-new-york-6,4.3,308,,4765.712537678555,New York,NY,New American,newamerican,,4.77,,Muy Alta,Excelente
+uLWFI7kseoU98qHiGWVgsg,Tara Mór,tara-mór-new-york-6,4.3,308,,4765.712537678555,New York,NY,Irish,irish,,4.77,,Muy Alta,Excelente
+OWNmOq-TAsHjGcYdCVclSw,Osteria La Baia,osteria-la-baia-new-york,4.3,234,,6369.6356365021875,New York,NY,Italian,italian,,6.37,,Muy Alta,Excelente
+OWNmOq-TAsHjGcYdCVclSw,Osteria La Baia,osteria-la-baia-new-york,4.3,234,,6369.6356365021875,New York,NY,Venues & Event Spaces,venues,,6.37,,Muy Alta,Excelente
+OWNmOq-TAsHjGcYdCVclSw,Osteria La Baia,osteria-la-baia-new-york,4.3,234,,6369.6356365021875,New York,NY,Wine Bars,wine_bars,,6.37,,Muy Alta,Excelente
+F4vWDviVSvfRdrCw1no0Gg,Al-Andalus,al-andalus-new-york,4.4,18,,2313.0102496890904,New York,NY,Tapas Bars,tapas,,2.31,,Media,Excelente
+gNGxh97n0NZgYG1Q_no9Kg,Potluck Club 佰樂,potluck-club-佰樂-new-york,4.4,524,,1562.3751366004904,New York,NY,Cantonese,cantonese,,1.56,,Muy Alta,Excelente
+gNGxh97n0NZgYG1Q_no9Kg,Potluck Club 佰樂,potluck-club-佰樂-new-york,4.4,524,,1562.3751366004904,New York,NY,Asian Fusion,asianfusion,,1.56,,Muy Alta,Excelente
+ycaOcLWT4u4IMHljEoGdFw,Yumpling,yumpling-new-york-7,4.7,53,2.0,6173.207473730152,New York,NY,Taiwanese,taiwanese,$$,6.17,Moderado,Alta,Excelente
+ycaOcLWT4u4IMHljEoGdFw,Yumpling,yumpling-new-york-7,4.7,53,2.0,6173.207473730152,New York,NY,Noodles,noodles,$$,6.17,Moderado,Alta,Excelente
+ycaOcLWT4u4IMHljEoGdFw,Yumpling,yumpling-new-york-7,4.7,53,2.0,6173.207473730152,New York,NY,Asian Fusion,asianfusion,$$,6.17,Moderado,Alta,Excelente
+XRjeE9yFANgsG12FWUOoXg,Gair,gair-brooklyn,4.4,31,,490.11089108013124,Brooklyn,NY,Cocktail Bars,cocktailbars,,0.49,,Media,Excelente
+XRjeE9yFANgsG12FWUOoXg,Gair,gair-brooklyn,4.4,31,,490.11089108013124,Brooklyn,NY,Burgers,burgers,,0.49,,Media,Excelente
+XRjeE9yFANgsG12FWUOoXg,Gair,gair-brooklyn,4.4,31,,490.11089108013124,Brooklyn,NY,American,tradamerican,,0.49,,Media,Excelente
+ihplCj2HKWR7z-bBKf8Nzw,POST,post-new-york-2,4.5,407,2.0,2152.187062373542,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,2.15,Moderado,Muy Alta,Excelente
+ihplCj2HKWR7z-bBKf8Nzw,POST,post-new-york-2,4.5,407,2.0,2152.187062373542,New York,NY,Cocktail Bars,cocktailbars,$$,2.15,Moderado,Muy Alta,Excelente
+ihplCj2HKWR7z-bBKf8Nzw,POST,post-new-york-2,4.5,407,2.0,2152.187062373542,New York,NY,New American,newamerican,$$,2.15,Moderado,Muy Alta,Excelente
+G2-zbnQ4D_jjymepeX8i8g,Fish Cheeks,fish-cheeks-brooklyn-2,4.4,50,,3146.4386594540188,Brooklyn,NY,Thai,thai,,3.15,,Media,Excelente
+f4QBa0khsF9Ut99Tc9IMIA,Haswell Green's,haswell-greens-new-york-3,4.5,704,2.0,6441.073289973154,New York,NY,New American,newamerican,$$,6.44,Moderado,Muy Alta,Excelente
+f4QBa0khsF9Ut99Tc9IMIA,Haswell Green's,haswell-greens-new-york-3,4.5,704,2.0,6441.073289973154,New York,NY,Piano Bars,pianobars,$$,6.44,Moderado,Muy Alta,Excelente
+f4QBa0khsF9Ut99Tc9IMIA,Haswell Green's,haswell-greens-new-york-3,4.5,704,2.0,6441.073289973154,New York,NY,Sports Bars,sportsbars,$$,6.44,Moderado,Muy Alta,Excelente
+GgaJ3L2NuA4VX4j10cm0lQ,Habibi Rooftop the Restaurant,habibi-rooftop-the-restaurant-brooklyn,4.1,46,,6005.61275922587,Brooklyn,NY,Arabic,arabian,,6.01,,Media,Excelente
+GgaJ3L2NuA4VX4j10cm0lQ,Habibi Rooftop the Restaurant,habibi-rooftop-the-restaurant-brooklyn,4.1,46,,6005.61275922587,Brooklyn,NY,Lebanese,lebanese,,6.01,,Media,Excelente
+GgaJ3L2NuA4VX4j10cm0lQ,Habibi Rooftop the Restaurant,habibi-rooftop-the-restaurant-brooklyn,4.1,46,,6005.61275922587,Brooklyn,NY,Persian/Iranian,persian,,6.01,,Media,Excelente
+KgpOYAG-r_eDsQXFXt0nnQ,Balthazar,balthazar-new-york-2,4.0,3927,3.0,1933.090338776113,New York,NY,French,french,$$$,1.93,Caro,Muy Alta,Buena
+KgpOYAG-r_eDsQXFXt0nnQ,Balthazar,balthazar-new-york-2,4.0,3927,3.0,1933.090338776113,New York,NY,Breakfast & Brunch,breakfast_brunch,$$$,1.93,Caro,Muy Alta,Buena
+krZunArZFdp_2G1arwVuVw,Au Za'atar - Midtown East,au-zaatar-midtown-east-new-york-5,4.5,556,,6508.374151505281,New York,NY,Lebanese,lebanese,,6.51,,Muy Alta,Excelente
+4FD0TAxe70nb3ngk3sXF9Q,Uluh,uluh-new-york,4.4,1111,3.0,2724.029106478522,New York,NY,Tea Rooms,tea,$$$,2.72,Caro,Muy Alta,Excelente
+4FD0TAxe70nb3ngk3sXF9Q,Uluh,uluh-new-york,4.4,1111,3.0,2724.029106478522,New York,NY,Asian Fusion,asianfusion,$$$,2.72,Caro,Muy Alta,Excelente
+4FD0TAxe70nb3ngk3sXF9Q,Uluh,uluh-new-york,4.4,1111,3.0,2724.029106478522,New York,NY,Szechuan,szechuan,$$$,2.72,Caro,Muy Alta,Excelente
+xtxcAUvrD4dWHJd0cwvW1A,JeJu Noodle Bar,jeju-noodle-bar-new-york,4.2,1255,2.0,3246.4669387254835,New York,NY,Korean,korean,$$,3.25,Moderado,Muy Alta,Excelente
+xtxcAUvrD4dWHJd0cwvW1A,JeJu Noodle Bar,jeju-noodle-bar-new-york,4.2,1255,2.0,3246.4669387254835,New York,NY,Noodles,noodles,$$,3.25,Moderado,Muy Alta,Excelente
+xtxcAUvrD4dWHJd0cwvW1A,JeJu Noodle Bar,jeju-noodle-bar-new-york,4.2,1255,2.0,3246.4669387254835,New York,NY,Wine Bars,wine_bars,$$,3.25,Moderado,Muy Alta,Excelente
+XvSoRKqb1Xzp0uMbBX8GQQ,Easy Joy Dim Sum & AYCE Hot Pot,easy-joy-dim-sum-and-ayce-hot-pot-new-york,4.7,52,,1518.12558879457,New York,NY,Hot Pot,hotpot,,1.52,,Alta,Excelente
+XvSoRKqb1Xzp0uMbBX8GQQ,Easy Joy Dim Sum & AYCE Hot Pot,easy-joy-dim-sum-and-ayce-hot-pot-new-york,4.7,52,,1518.12558879457,New York,NY,Dim Sum,dimsum,,1.52,,Alta,Excelente
+XvSoRKqb1Xzp0uMbBX8GQQ,Easy Joy Dim Sum & AYCE Hot Pot,easy-joy-dim-sum-and-ayce-hot-pot-new-york,4.7,52,,1518.12558879457,New York,NY,Buffets,buffets,,1.52,,Alta,Excelente
+6GAB0Rn6eBqCUO9Tx9BNgQ,bōm,bōm-new-york-3,4.8,64,,3792.9545790539305,New York,NY,Korean,korean,,3.79,,Alta,Excelente
+vVVmHacu2YAxKfpIjhfd1g,Norma,norma-new-york-5,4.4,738,2.0,4398.051938463937,New York,NY,Pizza,pizza,$$,4.4,Moderado,Muy Alta,Excelente
+vVVmHacu2YAxKfpIjhfd1g,Norma,norma-new-york-5,4.4,738,2.0,4398.051938463937,New York,NY,Sicilian,sicilian,$$,4.4,Moderado,Muy Alta,Excelente
+eRtceh_W_yniAfCqJni5Bg,Go! Go! Curry!,go-go-curry-new-york-32,4.0,1525,2.0,5470.505786478719,New York,NY,Japanese Curry,japacurry,$$,5.47,Moderado,Muy Alta,Buena
+eRtceh_W_yniAfCqJni5Bg,Go! Go! Curry!,go-go-curry-new-york-32,4.0,1525,2.0,5470.505786478719,New York,NY,Comfort Food,comfortfood,$$,5.47,Moderado,Muy Alta,Buena
+dtcV8BLJ-0yVdYi0rwlLog,Ali Baba Mediterranean And Turkish Cuisine,ali-baba-mediterranean-and-turkish-cuisine-new-york,4.7,128,,6134.752122800614,New York,NY,Mediterranean,mediterranean,,6.13,,Alta,Excelente
+dtcV8BLJ-0yVdYi0rwlLog,Ali Baba Mediterranean And Turkish Cuisine,ali-baba-mediterranean-and-turkish-cuisine-new-york,4.7,128,,6134.752122800614,New York,NY,Halal,halal,,6.13,,Alta,Excelente
+dtcV8BLJ-0yVdYi0rwlLog,Ali Baba Mediterranean And Turkish Cuisine,ali-baba-mediterranean-and-turkish-cuisine-new-york,4.7,128,,6134.752122800614,New York,NY,Turkish,turkish,,6.13,,Alta,Excelente
+mVN2G1c5bRtAsNlr2Tbx6Q,White Oak Tavern,white-oak-tavern-new-york-2,4.2,505,2.0,2765.0493936765115,New York,NY,New American,newamerican,$$,2.77,Moderado,Muy Alta,Excelente
+mVN2G1c5bRtAsNlr2Tbx6Q,White Oak Tavern,white-oak-tavern-new-york-2,4.2,505,2.0,2765.0493936765115,New York,NY,Whiskey Bars,whiskeybars,$$,2.77,Moderado,Muy Alta,Excelente
+mVN2G1c5bRtAsNlr2Tbx6Q,White Oak Tavern,white-oak-tavern-new-york-2,4.2,505,2.0,2765.0493936765115,New York,NY,Cocktail Bars,cocktailbars,$$,2.77,Moderado,Muy Alta,Excelente
+a6SzfZ2F-uELmymusQVMBg,Karczma,karczma-brooklyn,4.4,774,2.0,4273.031540604128,Brooklyn,NY,Polish,polish,$$,4.27,Moderado,Muy Alta,Excelente
+xQag1K9NezcXdXXn2AZcqA,Kjun,kjun-new-york,4.5,330,3.0,5050.983070359106,New York,NY,Korean,korean,$$$,5.05,Caro,Muy Alta,Excelente
+xQag1K9NezcXdXXn2AZcqA,Kjun,kjun-new-york,4.5,330,3.0,5050.983070359106,New York,NY,Cajun/Creole,cajun,$$$,5.05,Caro,Muy Alta,Excelente
+NDIrifAl6K-RrnZ2D3ZGbw,Emily,emily-brooklyn-2,4.0,989,2.0,3392.620152236827,Brooklyn,NY,American,tradamerican,$$,3.39,Moderado,Muy Alta,Buena
+LOeDR4X-YRToeo3hy_plew,The Fulton by Jean-Georges,the-fulton-by-jean-georges-new-york-2,3.6,550,3.0,572.74570344885,New York,NY,Seafood,seafood,$$$,0.57,Caro,Muy Alta,Buena
+LOeDR4X-YRToeo3hy_plew,The Fulton by Jean-Georges,the-fulton-by-jean-georges-new-york-2,3.6,550,3.0,572.74570344885,New York,NY,Live/Raw Food,raw_food,$$$,0.57,Caro,Muy Alta,Buena
+ETgJqJHV7BW6pIr9Ox74sA,"Amélie west village Restaurant, Bistro & Wine Bar",amelie-new-york-6,4.3,3000,3.0,3025.2046011717844,New York,NY,French,french,$$$,3.03,Caro,Muy Alta,Excelente
+ETgJqJHV7BW6pIr9Ox74sA,"Amélie west village Restaurant, Bistro & Wine Bar",amelie-new-york-6,4.3,3000,3.0,3025.2046011717844,New York,NY,Wine Bars,wine_bars,$$$,3.03,Caro,Muy Alta,Excelente
+ETgJqJHV7BW6pIr9Ox74sA,"Amélie west village Restaurant, Bistro & Wine Bar",amelie-new-york-6,4.3,3000,3.0,3025.2046011717844,New York,NY,Cocktail Bars,cocktailbars,$$$,3.03,Caro,Muy Alta,Excelente
+mESab-FqL5QqSVsnX72asQ,Zen Ramen & Sushi,zen-ramen-and-sushi-new-york,4.5,3394,2.0,5159.743917374788,New York,NY,Sushi Bars,sushi,$$,5.16,Moderado,Muy Alta,Excelente
+mESab-FqL5QqSVsnX72asQ,Zen Ramen & Sushi,zen-ramen-and-sushi-new-york,4.5,3394,2.0,5159.743917374788,New York,NY,Ramen,ramen,$$,5.16,Moderado,Muy Alta,Excelente
+mESab-FqL5QqSVsnX72asQ,Zen Ramen & Sushi,zen-ramen-and-sushi-new-york,4.5,3394,2.0,5159.743917374788,New York,NY,Salad,salad,$$,5.16,Moderado,Muy Alta,Excelente
+CGnvt7JZfJDiNGhXsMUHeQ,Pierozek,pierozek-brooklyn,4.7,233,2.0,4197.814594374768,Brooklyn,NY,Polish,polish,$$,4.2,Moderado,Muy Alta,Excelente
+1XgqwPF8JN-OVYDaKmO6SQ,Gulp,gulp-long-island-city-2,4.8,414,,6613.806917315568,Long Island City,NY,Taiwanese,taiwanese,,6.61,,Muy Alta,Excelente
+ryvBsB9FrBBZDak87iGS1w,Sea Fire Grill,sea-fire-grill-new-york,4.5,1682,3.0,5771.732704349051,New York,NY,Seafood,seafood,$$$,5.77,Caro,Muy Alta,Excelente
+ryvBsB9FrBBZDak87iGS1w,Sea Fire Grill,sea-fire-grill-new-york,4.5,1682,3.0,5771.732704349051,New York,NY,Steakhouses,steak,$$$,5.77,Caro,Muy Alta,Excelente
+ryvBsB9FrBBZDak87iGS1w,Sea Fire Grill,sea-fire-grill-new-york,4.5,1682,3.0,5771.732704349051,New York,NY,Bars,bars,$$$,5.77,Caro,Muy Alta,Excelente
+dpo_TBvuRi2nEzuVdO4AiQ,Mitr Thai,mitr-thai-new-york,4.6,797,,5827.249276768314,New York,NY,Thai,thai,,5.83,,Muy Alta,Excelente
+YoaxZHPgMPb9O5_hRV6VQw,L&B Spumoni Gardens,l-and-b-spumoni-gardens-brooklyn-6,4.0,86,2.0,377.52288866768714,Brooklyn,NY,Pizza,pizza,$$,0.38,Moderado,Alta,Buena
+YoaxZHPgMPb9O5_hRV6VQw,L&B Spumoni Gardens,l-and-b-spumoni-gardens-brooklyn-6,4.0,86,2.0,377.52288866768714,Brooklyn,NY,Italian,italian,$$,0.38,Moderado,Alta,Buena
+pGrQRME6rmAYTehRRa3ODQ,Borgo,borgo-new-york,3.9,51,,4165.654969919739,New York,NY,Italian,italian,,4.17,,Alta,Buena
+pGrQRME6rmAYTehRRa3ODQ,Borgo,borgo-new-york,3.9,51,,4165.654969919739,New York,NY,Wine Bars,wine_bars,,4.17,,Alta,Buena
+zIL78ktI7UMoOw8vHYtK2g,Little Maven,little-maven-new-york,4.6,114,,3728.5071564440796,New York,NY,New American,newamerican,,3.73,,Alta,Excelente
+zIL78ktI7UMoOw8vHYtK2g,Little Maven,little-maven-new-york,4.6,114,,3728.5071564440796,New York,NY,Pasta Shops,pastashops,,3.73,,Alta,Excelente
+zIL78ktI7UMoOw8vHYtK2g,Little Maven,little-maven-new-york,4.6,114,,3728.5071564440796,New York,NY,Cocktail Bars,cocktailbars,,3.73,,Alta,Excelente
+4qCe2wTRGqbjP0wkI2Yy3g,Chama Mama,chama-mama-new-york-6,4.3,209,,8620.66820988881,New York,NY,Georgian,georgian,,8.62,,Muy Alta,Excelente
+4qCe2wTRGqbjP0wkI2Yy3g,Chama Mama,chama-mama-new-york-6,4.3,209,,8620.66820988881,New York,NY,Wine Bars,wine_bars,,8.62,,Muy Alta,Excelente
+4qCe2wTRGqbjP0wkI2Yy3g,Chama Mama,chama-mama-new-york-6,4.3,209,,8620.66820988881,New York,NY,Cocktail Bars,cocktailbars,,8.62,,Muy Alta,Excelente
+W4hobe10Fy54MKqmLaObEg,Cafe Mogador,cafe-mogador-new-york,4.1,2280,2.0,2550.5585110387656,New York,NY,Moroccan,moroccan,$$,2.55,Moderado,Muy Alta,Excelente
+W4hobe10Fy54MKqmLaObEg,Cafe Mogador,cafe-mogador-new-york,4.1,2280,2.0,2550.5585110387656,New York,NY,Middle Eastern,mideastern,$$,2.55,Moderado,Muy Alta,Excelente
+W4hobe10Fy54MKqmLaObEg,Cafe Mogador,cafe-mogador-new-york,4.1,2280,2.0,2550.5585110387656,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,2.55,Moderado,Muy Alta,Excelente
+B3_K2kUVbYOU0VaLcj_LTw,Thai Villa,thai-villa-new-york-2,4.4,5251,2.0,3733.2340039118267,New York,NY,Thai,thai,$$,3.73,Moderado,Muy Alta,Excelente
+8XHbZIKDQbXhyKIGiukVeQ,Boucherie Union Square,boucherie-union-square-new-york-2,4.5,1858,3.0,3562.838956053007,New York,NY,Steakhouses,steak,$$$,3.56,Caro,Muy Alta,Excelente
+8XHbZIKDQbXhyKIGiukVeQ,Boucherie Union Square,boucherie-union-square-new-york-2,4.5,1858,3.0,3562.838956053007,New York,NY,French,french,$$$,3.56,Caro,Muy Alta,Excelente
+8XHbZIKDQbXhyKIGiukVeQ,Boucherie Union Square,boucherie-union-square-new-york-2,4.5,1858,3.0,3562.838956053007,New York,NY,Cocktail Bars,cocktailbars,$$$,3.56,Caro,Muy Alta,Excelente
+_Ahg6l14qXsAvSHDvS5g8Q,CHADA,chada-west-village,4.5,82,,2682.7163993886907,West Village,NY,Thai,thai,,2.68,,Alta,Excelente
+l852qvuHVpY3HCGlisSbaA,NIKU X,niku-x-new-york-5,4.7,386,4.0,4973.129894793241,New York,NY,Seafood,seafood,$$$$,4.97,Muy Caro,Muy Alta,Excelente
+l852qvuHVpY3HCGlisSbaA,NIKU X,niku-x-new-york-5,4.7,386,4.0,4973.129894793241,New York,NY,Steakhouses,steak,$$$$,4.97,Muy Caro,Muy Alta,Excelente
+l852qvuHVpY3HCGlisSbaA,NIKU X,niku-x-new-york-5,4.7,386,4.0,4973.129894793241,New York,NY,Barbeque,bbq,$$$$,4.97,Muy Caro,Muy Alta,Excelente
+m4lJL1hpJCkfB_fXsj8iQQ,The Rogue Panda,the-rogue-panda-brooklyn,4.5,83,,286.2482082380363,Brooklyn,NY,Chinese,chinese,,0.29,,Alta,Excelente
+m4lJL1hpJCkfB_fXsj8iQQ,The Rogue Panda,the-rogue-panda-brooklyn,4.5,83,,286.2482082380363,Brooklyn,NY,Vegan,vegan,,0.29,,Alta,Excelente
+m4lJL1hpJCkfB_fXsj8iQQ,The Rogue Panda,the-rogue-panda-brooklyn,4.5,83,,286.2482082380363,Brooklyn,NY,Vegetarian,vegetarian,,0.29,,Alta,Excelente
+MyAnui0DRUmhiapKQrx2Sg,Seoul BAP,seoul-bap-new-york,4.8,236,3.0,4434.481223444658,New York,NY,Korean,korean,$$$,4.43,Caro,Muy Alta,Excelente
+MyAnui0DRUmhiapKQrx2Sg,Seoul BAP,seoul-bap-new-york,4.8,236,3.0,4434.481223444658,New York,NY,Cocktail Bars,cocktailbars,$$$,4.43,Caro,Muy Alta,Excelente
+MyAnui0DRUmhiapKQrx2Sg,Seoul BAP,seoul-bap-new-york,4.8,236,3.0,4434.481223444658,New York,NY,Tapas/Small Plates,tapasmallplates,$$$,4.43,Caro,Muy Alta,Excelente
+c_Kellz-oODKoNpcRbV24w,MONO+MONO,mono-mono-new-york-9,4.0,1126,2.0,2267.8128313816633,New York,NY,Korean,korean,$$,2.27,Moderado,Muy Alta,Buena
+c_Kellz-oODKoNpcRbV24w,MONO+MONO,mono-mono-new-york-9,4.0,1126,2.0,2267.8128313816633,New York,NY,Cocktail Bars,cocktailbars,$$,2.27,Moderado,Muy Alta,Buena
+c_Kellz-oODKoNpcRbV24w,MONO+MONO,mono-mono-new-york-9,4.0,1126,2.0,2267.8128313816633,New York,NY,Desserts,desserts,$$,2.27,Moderado,Muy Alta,Buena
+BfpCasg4DRc1PO4jdCZqlA,Don Don,don-don-new-york,4.4,121,,5608.484042889075,New York,NY,Barbeque,bbq,,5.61,,Alta,Excelente
+BfpCasg4DRc1PO4jdCZqlA,Don Don,don-don-new-york,4.4,121,,5608.484042889075,New York,NY,Specialty Food,gourmet,,5.61,,Alta,Excelente
+BfpCasg4DRc1PO4jdCZqlA,Don Don,don-don-new-york,4.4,121,,5608.484042889075,New York,NY,Korean,korean,,5.61,,Alta,Excelente
+kG3jahpYUH_fSMnf3wO64Q,Susukino Ramen,susukino-ramen-new-york-2,4.4,127,,1419.2710487171291,New York,NY,Ramen,ramen,,1.42,,Alta,Excelente
+k8YJDry6_pbPIiCPeK-6mQ,Mikado,mikado-brooklyn,4.6,132,,1692.414535849875,Brooklyn,NY,Japanese,japanese,,1.69,,Alta,Excelente
+k8YJDry6_pbPIiCPeK-6mQ,Mikado,mikado-brooklyn,4.6,132,,1692.414535849875,Brooklyn,NY,Sushi Bars,sushi,,1.69,,Alta,Excelente
+k8YJDry6_pbPIiCPeK-6mQ,Mikado,mikado-brooklyn,4.6,132,,1692.414535849875,Brooklyn,NY,Soup,soup,,1.69,,Alta,Excelente
+_G5JMPOkU6IG1OKbhw3gXA,Peaches Prime,peaches-prime-brooklyn,4.4,109,3.0,2356.3476892882663,Brooklyn,NY,Southern,southern,$$$,2.36,Caro,Alta,Excelente
+_G5JMPOkU6IG1OKbhw3gXA,Peaches Prime,peaches-prime-brooklyn,4.4,109,3.0,2356.3476892882663,Brooklyn,NY,New American,newamerican,$$$,2.36,Caro,Alta,Excelente
+_G5JMPOkU6IG1OKbhw3gXA,Peaches Prime,peaches-prime-brooklyn,4.4,109,3.0,2356.3476892882663,Brooklyn,NY,Seafood,seafood,$$$,2.36,Caro,Alta,Excelente
+cgiwHTmlUD-2em2MCvmzeA,Java Indonesian Restaurant,java-indonesian-restaurant-brooklyn,4.1,270,2.0,4836.891292671893,Brooklyn,NY,Indonesian,indonesian,$$,4.84,Moderado,Muy Alta,Excelente
+8zTyhMq0ki83WoWrq4D0qw,Nón Lá,nón-lá-new-york-10,4.5,300,2.0,2262.5093498923125,New York,NY,Vietnamese,vietnamese,$$,2.26,Moderado,Muy Alta,Excelente
+j1S3NUrkB3BVT49n_e76NQ,Best Bagel & Coffee,best-bagel-and-coffee-new-york,4.5,5166,2.0,5202.248023208401,New York,NY,Bagels,bagels,$$,5.2,Moderado,Muy Alta,Excelente
+j1S3NUrkB3BVT49n_e76NQ,Best Bagel & Coffee,best-bagel-and-coffee-new-york,4.5,5166,2.0,5202.248023208401,New York,NY,Coffee & Tea,coffee,$$,5.2,Moderado,Muy Alta,Excelente
+j1S3NUrkB3BVT49n_e76NQ,Best Bagel & Coffee,best-bagel-and-coffee-new-york,4.5,5166,2.0,5202.248023208401,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,5.2,Moderado,Muy Alta,Excelente
+nu4IkeHHUQHeD4jTajbk4Q,Sophra Grill,sophra-grill-new-york,4.7,184,2.0,4789.323703323599,New York,NY,Mediterranean,mediterranean,$$,4.79,Moderado,Alta,Excelente
+nu4IkeHHUQHeD4jTajbk4Q,Sophra Grill,sophra-grill-new-york,4.7,184,2.0,4789.323703323599,New York,NY,Turkish,turkish,$$,4.79,Moderado,Alta,Excelente
+nu4IkeHHUQHeD4jTajbk4Q,Sophra Grill,sophra-grill-new-york,4.7,184,2.0,4789.323703323599,New York,NY,Halal,halal,$$,4.79,Moderado,Alta,Excelente
+q1uIqB8PvyCCX8TajaRYBg,Little Owl,little-owl-new-york-3,4.2,1539,3.0,3128.132245299869,New York,NY,Breakfast & Brunch,breakfast_brunch,$$$,3.13,Caro,Muy Alta,Excelente
+q1uIqB8PvyCCX8TajaRYBg,Little Owl,little-owl-new-york-3,4.2,1539,3.0,3128.132245299869,New York,NY,Mediterranean,mediterranean,$$$,3.13,Caro,Muy Alta,Excelente
+q1uIqB8PvyCCX8TajaRYBg,Little Owl,little-owl-new-york-3,4.2,1539,3.0,3128.132245299869,New York,NY,American,tradamerican,$$$,3.13,Caro,Muy Alta,Excelente
+eQ4QUGvuHGBzsOrphsVc6A,Kimura,kimura-new-york,4.5,527,2.0,2662.070010963247,New York,NY,Japanese,japanese,$$,2.66,Moderado,Muy Alta,Excelente
+eQ4QUGvuHGBzsOrphsVc6A,Kimura,kimura-new-york,4.5,527,2.0,2662.070010963247,New York,NY,Hot Pot,hotpot,$$,2.66,Moderado,Muy Alta,Excelente
+eQ4QUGvuHGBzsOrphsVc6A,Kimura,kimura-new-york,4.5,527,2.0,2662.070010963247,New York,NY,Sushi Bars,sushi,$$,2.66,Moderado,Muy Alta,Excelente
+AdAZ_V986tGg7RVcx-6EEw,Greywind,greywind-new-york,4.0,90,,5591.6142285753285,New York,NY,Wine Bars,wine_bars,,5.59,,Alta,Buena
+AdAZ_V986tGg7RVcx-6EEw,Greywind,greywind-new-york,4.0,90,,5591.6142285753285,New York,NY,Tapas/Small Plates,tapasmallplates,,5.59,,Alta,Buena
+AdAZ_V986tGg7RVcx-6EEw,Greywind,greywind-new-york,4.0,90,,5591.6142285753285,New York,NY,Beer Bar,beerbar,,5.59,,Alta,Buena
+R26zweQ8-xoZS7iHkXQOvw,Shanghai 21,shanghai-21-new-york-2,4.2,2124,2.0,1064.266178132872,New York,NY,Shanghainese,shanghainese,$$,1.06,Moderado,Muy Alta,Excelente
+hJiVUJ_qYoCM8ITnaDxoQg,One40 Rooftop,one40-rooftop-new-york,3.8,39,,1724.440049375272,New York,NY,Breakfast & Brunch,breakfast_brunch,,1.72,,Media,Buena
+hJiVUJ_qYoCM8ITnaDxoQg,One40 Rooftop,one40-rooftop-new-york,3.8,39,,1724.440049375272,New York,NY,Salad,salad,,1.72,,Media,Buena
+hJiVUJ_qYoCM8ITnaDxoQg,One40 Rooftop,one40-rooftop-new-york,3.8,39,,1724.440049375272,New York,NY,Cocktail Bars,cocktailbars,,1.72,,Media,Buena
+9yc2V6zNpLG58uPV_ykBog,Boqueria W40th,boqueria-west-40th-st-new-york,4.1,891,3.0,5561.725226823086,New York,NY,Tapas/Small Plates,tapasmallplates,$$$,5.56,Caro,Muy Alta,Excelente
+9yc2V6zNpLG58uPV_ykBog,Boqueria W40th,boqueria-west-40th-st-new-york,4.1,891,3.0,5561.725226823086,New York,NY,Spanish,spanish,$$$,5.56,Caro,Muy Alta,Excelente
+9yc2V6zNpLG58uPV_ykBog,Boqueria W40th,boqueria-west-40th-st-new-york,4.1,891,3.0,5561.725226823086,New York,NY,Tapas Bars,tapas,$$$,5.56,Caro,Muy Alta,Excelente
+m4CFfE1_u5rwVgb45ZqRpA,Sofreh,sofreh-brooklyn,4.0,519,3.0,3330.153338288142,Brooklyn,NY,Persian/Iranian,persian,$$$,3.33,Caro,Muy Alta,Buena
+zq0zWPZYvtxOkJ7nDISJzw,Soothr,soothr-long-island-city,4.1,63,,6487.201000354673,Long Island City,NY,Cocktail Bars,cocktailbars,,6.49,,Alta,Excelente
+zq0zWPZYvtxOkJ7nDISJzw,Soothr,soothr-long-island-city,4.1,63,,6487.201000354673,Long Island City,NY,Thai,thai,,6.49,,Alta,Excelente
+zq0zWPZYvtxOkJ7nDISJzw,Soothr,soothr-long-island-city,4.1,63,,6487.201000354673,Long Island City,NY,Noodles,noodles,,6.49,,Alta,Excelente
+aU3EPA1W-u_WAcwD4ZnOQQ,King’s Kitchen,king-s-kitchen-new-york,4.0,38,2.0,1195.2589496826838,New York,NY,Noodles,noodles,$$,1.2,Moderado,Media,Buena
+aU3EPA1W-u_WAcwD4ZnOQQ,King’s Kitchen,king-s-kitchen-new-york,4.0,38,2.0,1195.2589496826838,New York,NY,Dim Sum,dimsum,$$,1.2,Moderado,Media,Buena
+aU3EPA1W-u_WAcwD4ZnOQQ,King’s Kitchen,king-s-kitchen-new-york,4.0,38,2.0,1195.2589496826838,New York,NY,Cantonese,cantonese,$$,1.2,Moderado,Media,Buena
+TrQa5GHWbQ8hjYMArJBIlA,Good Days,good-days-new-york,5.0,1,,2548.5602218779286,New York,NY,Burgers,burgers,,2.55,,Baja,Excelente
+TrQa5GHWbQ8hjYMArJBIlA,Good Days,good-days-new-york,5.0,1,,2548.5602218779286,New York,NY,Cocktail Bars,cocktailbars,,2.55,,Baja,Excelente
+j-r95E-S2GUyoR2b6MTqpA,Ozakaya,ozakaya-brooklyn,4.5,314,3.0,3754.6879110124673,Brooklyn,NY,Izakaya,izakaya,$$$,3.75,Caro,Muy Alta,Excelente
+j-r95E-S2GUyoR2b6MTqpA,Ozakaya,ozakaya-brooklyn,4.5,314,3.0,3754.6879110124673,Brooklyn,NY,Sushi Bars,sushi,$$$,3.75,Caro,Muy Alta,Excelente
+2UrY1cvtQAcj4XbWBfqVpA,Twin Tails,twin-tails-new-york,4.5,159,,7067.9683522164405,New York,NY,Thai,thai,,7.07,,Alta,Excelente
+2UrY1cvtQAcj4XbWBfqVpA,Twin Tails,twin-tails-new-york,4.5,159,,7067.9683522164405,New York,NY,Vietnamese,vietnamese,,7.07,,Alta,Excelente
+2UrY1cvtQAcj4XbWBfqVpA,Twin Tails,twin-tails-new-york,4.5,159,,7067.9683522164405,New York,NY,Cocktail Bars,cocktailbars,,7.07,,Alta,Excelente
+OYy_T2muBGFaRK2TLxIImQ,Inkaico,inkaico-brooklyn,4.5,11,,3102.2490299976293,Brooklyn,NY,Seafood,seafood,,3.1,,Media,Excelente
+OYy_T2muBGFaRK2TLxIImQ,Inkaico,inkaico-brooklyn,4.5,11,,3102.2490299976293,Brooklyn,NY,Breakfast & Brunch,breakfast_brunch,,3.1,,Media,Excelente
+OYy_T2muBGFaRK2TLxIImQ,Inkaico,inkaico-brooklyn,4.5,11,,3102.2490299976293,Brooklyn,NY,Peruvian,peruvian,,3.1,,Media,Excelente
+ByJBXa3HwPqw8eSPfDObkg,Mint Heights,mint-heights-brooklyn-3,4.4,164,,677.9322875725851,Brooklyn,NY,Indian,indpak,,0.68,,Alta,Excelente
+D_Rjd2js4_lkk51Obvlveg,K'Far,kfar-brooklyn-3,4.4,242,2.0,3460.842615433877,Brooklyn,NY,Breakfast & Brunch,breakfast_brunch,$$,3.46,Moderado,Muy Alta,Excelente
+D_Rjd2js4_lkk51Obvlveg,K'Far,kfar-brooklyn-3,4.4,242,2.0,3460.842615433877,Brooklyn,NY,Bagels,bagels,$$,3.46,Moderado,Muy Alta,Excelente
+D_Rjd2js4_lkk51Obvlveg,K'Far,kfar-brooklyn-3,4.4,242,2.0,3460.842615433877,Brooklyn,NY,Middle Eastern,mideastern,$$,3.46,Moderado,Muy Alta,Excelente
+utM-5navObsVA5sCRHobzA,Madre,madre-brooklyn-2,4.5,233,3.0,4329.553054231265,Brooklyn,NY,New American,newamerican,$$$,4.33,Caro,Muy Alta,Excelente
+EiWyUxorab2nA26fkrtX3w,Enoteca,enoteca-new-york-2,4.5,6,,6560.028728146383,New York,NY,Tapas Bars,tapas,,6.56,,Baja,Excelente
+EiWyUxorab2nA26fkrtX3w,Enoteca,enoteca-new-york-2,4.5,6,,6560.028728146383,New York,NY,Basque,basque,,6.56,,Baja,Excelente
+EiWyUxorab2nA26fkrtX3w,Enoteca,enoteca-new-york-2,4.5,6,,6560.028728146383,New York,NY,Spanish,spanish,,6.56,,Baja,Excelente
+vA2VEhW6S1ioX6tXtQdO9A,Lemongrass Brooklyn,lemongrass-brooklyn-brooklyn,4.3,1611,2.0,1878.6133935864834,Brooklyn,NY,Thai,thai,$$,1.88,Moderado,Muy Alta,Excelente
+vA2VEhW6S1ioX6tXtQdO9A,Lemongrass Brooklyn,lemongrass-brooklyn-brooklyn,4.3,1611,2.0,1878.6133935864834,Brooklyn,NY,Asian Fusion,asianfusion,$$,1.88,Moderado,Muy Alta,Excelente
+vA2VEhW6S1ioX6tXtQdO9A,Lemongrass Brooklyn,lemongrass-brooklyn-brooklyn,4.3,1611,2.0,1878.6133935864834,Brooklyn,NY,Noodles,noodles,$$,1.88,Moderado,Muy Alta,Excelente
+7Yh4Zp-l3is-4V9MrDoAIw,Lolita,lolita-new-york,4.2,156,,5759.366717098827,New York,NY,Cocktail Bars,cocktailbars,,5.76,,Alta,Excelente
+7Yh4Zp-l3is-4V9MrDoAIw,Lolita,lolita-new-york,4.2,156,,5759.366717098827,New York,NY,Mexican,mexican,,5.76,,Alta,Excelente
+7Yh4Zp-l3is-4V9MrDoAIw,Lolita,lolita-new-york,4.2,156,,5759.366717098827,New York,NY,Breakfast & Brunch,breakfast_brunch,,5.76,,Alta,Excelente
+Jyf4SNiBoU11dp28cGBoqA,Gatsby's Landing Times Square,gatsbys-landing-times-square-new-york,4.3,229,3.0,5725.178432805734,New York,NY,New American,newamerican,$$$,5.73,Caro,Muy Alta,Excelente
+bpMyfUjkLoNS54LPrlBmMw,Laliko,laliko-new-york,4.5,34,,2794.825528935759,New York,NY,Georgian,georgian,,2.79,,Media,Excelente
+Ipr7OmHumfZy7X9rFi6Qrw,Papa San,papa-san-new-york,4.2,64,,5508.429594540298,New York,NY,Bars,bars,,5.51,,Alta,Excelente
+Ipr7OmHumfZy7X9rFi6Qrw,Papa San,papa-san-new-york,4.2,64,,5508.429594540298,New York,NY,Latin American,latin,,5.51,,Alta,Excelente
+Ipr7OmHumfZy7X9rFi6Qrw,Papa San,papa-san-new-york,4.2,64,,5508.429594540298,New York,NY,Peruvian,peruvian,,5.51,,Alta,Excelente
+vyKBwzRdNX4yiJDIFv37iw,Oxomoco,oxomoco-brooklyn-2,4.2,774,3.0,4238.801677062333,Brooklyn,NY,Mexican,mexican,$$$,4.24,Caro,Muy Alta,Excelente
+QCH2dABKl4Ce-SOSuPk47Q,Sen Saigon,sen-saigon-new-york,4.8,54,,998.3940934237779,New York,NY,Vegan,vegan,,1.0,,Alta,Excelente
+QCH2dABKl4Ce-SOSuPk47Q,Sen Saigon,sen-saigon-new-york,4.8,54,,998.3940934237779,New York,NY,Vietnamese,vietnamese,,1.0,,Alta,Excelente
+QCH2dABKl4Ce-SOSuPk47Q,Sen Saigon,sen-saigon-new-york,4.8,54,,998.3940934237779,New York,NY,Vegetarian,vegetarian,,1.0,,Alta,Excelente
+9DivSn3HsXe_Sm5mEdX2hQ,Pig and Khao,pig-and-khao-new-york-4,4.3,78,,8859.07082965881,New York,NY,Filipino,filipino,,8.86,,Alta,Excelente
+9DivSn3HsXe_Sm5mEdX2hQ,Pig and Khao,pig-and-khao-new-york-4,4.3,78,,8859.07082965881,New York,NY,Pan Asian,panasian,,8.86,,Alta,Excelente
+9DivSn3HsXe_Sm5mEdX2hQ,Pig and Khao,pig-and-khao-new-york-4,4.3,78,,8859.07082965881,New York,NY,Thai,thai,,8.86,,Alta,Excelente
+js7pXIr0lGoTd_6HPMPckg,Okdongsik,okdongsik-new-york,4.3,413,2.0,4526.775985403035,New York,NY,Korean,korean,$$,4.53,Moderado,Muy Alta,Excelente
+js7pXIr0lGoTd_6HPMPckg,Okdongsik,okdongsik-new-york,4.3,413,2.0,4526.775985403035,New York,NY,Soup,soup,$$,4.53,Moderado,Muy Alta,Excelente
+q9VwJbrN0fGdm4L0oP2X8w,S&P,s-and-p-new-york,4.4,219,2.0,3974.8136788166307,New York,NY,Sandwiches,sandwiches,$$,3.97,Moderado,Muy Alta,Excelente
+q9VwJbrN0fGdm4L0oP2X8w,S&P,s-and-p-new-york,4.4,219,2.0,3974.8136788166307,New York,NY,Burgers,burgers,$$,3.97,Moderado,Muy Alta,Excelente
+kZlpYuEDs8j78A-qawCb4g,Sir Henry’s,sir-henry-s-new-york,4.4,140,3.0,6229.572631061735,New York,NY,Cocktail Bars,cocktailbars,$$$,6.23,Caro,Alta,Excelente
+kZlpYuEDs8j78A-qawCb4g,Sir Henry’s,sir-henry-s-new-york,4.4,140,3.0,6229.572631061735,New York,NY,New American,newamerican,$$$,6.23,Caro,Alta,Excelente
+aWkekCYI9zNA6xDwYEtYpg,Golden Wuish The Duck House,golden-wuish-the-duck-house-new-york,4.3,255,3.0,1039.7254554984916,New York,NY,Asian Fusion,asianfusion,$$$,1.04,Caro,Muy Alta,Excelente
+aWkekCYI9zNA6xDwYEtYpg,Golden Wuish The Duck House,golden-wuish-the-duck-house-new-york,4.3,255,3.0,1039.7254554984916,New York,NY,Dim Sum,dimsum,$$$,1.04,Caro,Muy Alta,Excelente
+aWkekCYI9zNA6xDwYEtYpg,Golden Wuish The Duck House,golden-wuish-the-duck-house-new-york,4.3,255,3.0,1039.7254554984916,New York,NY,Cocktail Bars,cocktailbars,$$$,1.04,Caro,Muy Alta,Excelente
+L9SuMN3UsGipopWOe3pr9w,Chiko,chiko-brooklyn-2,4.7,67,,4462.436414276305,Brooklyn,NY,Szechuan,szechuan,,4.46,,Alta,Excelente
+oJ6fy4fBv_3WskxH4NfNBg,Chef Huang Jian Bing & Peking Duck,chef-huang-jian-bing-and-peking-duck-new-york,4.5,148,,4687.57719657468,New York,NY,Chinese,chinese,,4.69,,Alta,Excelente
+oJ6fy4fBv_3WskxH4NfNBg,Chef Huang Jian Bing & Peking Duck,chef-huang-jian-bing-and-peking-duck-new-york,4.5,148,,4687.57719657468,New York,NY,Asian Fusion,asianfusion,,4.69,,Alta,Excelente
+iS5UhBr3RuXQntsAH2XMNA,Pep’s On Grand,pep-s-on-grand-new-york,4.5,90,,1520.8654193750538,New York,NY,Italian,italian,,1.52,,Alta,Excelente
+iS5UhBr3RuXQntsAH2XMNA,Pep’s On Grand,pep-s-on-grand-new-york,4.5,90,,1520.8654193750538,New York,NY,Pizza,pizza,,1.52,,Alta,Excelente
+iS5UhBr3RuXQntsAH2XMNA,Pep’s On Grand,pep-s-on-grand-new-york,4.5,90,,1520.8654193750538,New York,NY,Pasta Shops,pastashops,,1.52,,Alta,Excelente
+V95hnN4N2vw1ph2mDxIA7w,Olle,olle-new-york,4.4,361,3.0,4532.262927999578,New York,NY,Korean,korean,$$$,4.53,Caro,Muy Alta,Excelente
+g5f6p9jfzB30Mhcu6d5OWA,Petite Boucherie,petite-boucherie-new-york,4.5,391,3.0,3187.9506135902507,New York,NY,French,french,$$$,3.19,Caro,Muy Alta,Excelente
+e8Xw_TxPHLKB4tStjS_rJQ,Heritage Grand Restaurant & Pizza Bar,heritage-grand-restaurant-and-pizza-bar-new-york,4.5,91,3.0,5291.516971130166,New York,NY,Pizza,pizza,$$$,5.29,Caro,Alta,Excelente
+e8Xw_TxPHLKB4tStjS_rJQ,Heritage Grand Restaurant & Pizza Bar,heritage-grand-restaurant-and-pizza-bar-new-york,4.5,91,3.0,5291.516971130166,New York,NY,Bars,bars,$$$,5.29,Caro,Alta,Excelente
+RG5atiZtuNtpDu6GrNUQGw,Norma,norma-new-york-9,4.3,231,,6704.342784388256,New York,NY,Italian,italian,,6.7,,Muy Alta,Excelente
+RG5atiZtuNtpDu6GrNUQGw,Norma,norma-new-york-9,4.3,231,,6704.342784388256,New York,NY,Pizza,pizza,,6.7,,Muy Alta,Excelente
+Ptd1vzkvdeZUws9zuLR4FA,Omar’s Mediterranean Cuisine,omar-s-mediterranean-cuisine-new-york,4.7,87,,1293.3843898121197,New York,NY,Mediterranean,mediterranean,,1.29,,Alta,Excelente
+Ptd1vzkvdeZUws9zuLR4FA,Omar’s Mediterranean Cuisine,omar-s-mediterranean-cuisine-new-york,4.7,87,,1293.3843898121197,New York,NY,Salad,salad,,1.29,,Alta,Excelente
+Ptd1vzkvdeZUws9zuLR4FA,Omar’s Mediterranean Cuisine,omar-s-mediterranean-cuisine-new-york,4.7,87,,1293.3843898121197,New York,NY,Barbeque,bbq,,1.29,,Alta,Excelente
+_2Ymg8T3aQyTD40cpoRsSg,Marathon Hong Kong Diner,marathon-hong-kong-diner-queens,4.7,60,,6682.293466105882,Queens,NY,Chinese,chinese,,6.68,,Alta,Excelente
+_2Ymg8T3aQyTD40cpoRsSg,Marathon Hong Kong Diner,marathon-hong-kong-diner-queens,4.7,60,,6682.293466105882,Queens,NY,Diners,diners,,6.68,,Alta,Excelente
+_2Ymg8T3aQyTD40cpoRsSg,Marathon Hong Kong Diner,marathon-hong-kong-diner-queens,4.7,60,,6682.293466105882,Queens,NY,Hong Kong Style Cafe,hkcafe,,6.68,,Alta,Excelente
+lSKEPxxTYxCN9oi6CXRmcQ,Kin Ramen,kin-ramen-new-york,4.5,662,3.0,6672.51671066954,New York,NY,Ramen,ramen,$$$,6.67,Caro,Muy Alta,Excelente
+lSKEPxxTYxCN9oi6CXRmcQ,Kin Ramen,kin-ramen-new-york,4.5,662,3.0,6672.51671066954,New York,NY,Izakaya,izakaya,$$$,6.67,Caro,Muy Alta,Excelente
+B2R7gy6mvvNjrm7UzzX-Gw,Bstro 38,bstro-38-new-york-4,4.5,83,,5126.55315893218,New York,NY,Cocktail Bars,cocktailbars,,5.13,,Alta,Excelente
+B2R7gy6mvvNjrm7UzzX-Gw,Bstro 38,bstro-38-new-york-4,4.5,83,,5126.55315893218,New York,NY,American,tradamerican,,5.13,,Alta,Excelente
+B2R7gy6mvvNjrm7UzzX-Gw,Bstro 38,bstro-38-new-york-4,4.5,83,,5126.55315893218,New York,NY,Seafood,seafood,,5.13,,Alta,Excelente
+HrdIdeDZBTUdyEdSTPG1zg,Jack's Wife Freda,jacks-wife-freda-new-york-2,3.9,1025,2.0,2810.24518719307,New York,NY,Mediterranean,mediterranean,$$,2.81,Moderado,Muy Alta,Buena
+HrdIdeDZBTUdyEdSTPG1zg,Jack's Wife Freda,jacks-wife-freda-new-york-2,3.9,1025,2.0,2810.24518719307,New York,NY,Cocktail Bars,cocktailbars,$$,2.81,Moderado,Muy Alta,Buena
+HrdIdeDZBTUdyEdSTPG1zg,Jack's Wife Freda,jacks-wife-freda-new-york-2,3.9,1025,2.0,2810.24518719307,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,2.81,Moderado,Muy Alta,Buena
+Q-zg3X3OQ0gNABmwlgiczw,The Naked Pig,the-naked-pig-new-york,3.9,106,,6371.195116720888,New York,NY,New American,newamerican,,6.37,,Alta,Buena
+Q-zg3X3OQ0gNABmwlgiczw,The Naked Pig,the-naked-pig-new-york,3.9,106,,6371.195116720888,New York,NY,Breakfast & Brunch,breakfast_brunch,,6.37,,Alta,Buena
+Q-zg3X3OQ0gNABmwlgiczw,The Naked Pig,the-naked-pig-new-york,3.9,106,,6371.195116720888,New York,NY,Cocktail Bars,cocktailbars,,6.37,,Alta,Buena
+1xJV03v3g3oP3G5oDlWuoQ,Di An Di,di-an-di-brooklyn-2,3.9,444,2.0,4046.1009521363735,Brooklyn,NY,Vietnamese,vietnamese,$$,4.05,Moderado,Muy Alta,Buena
+1xJV03v3g3oP3G5oDlWuoQ,Di An Di,di-an-di-brooklyn-2,3.9,444,2.0,4046.1009521363735,Brooklyn,NY,Cocktail Bars,cocktailbars,$$,4.05,Moderado,Muy Alta,Buena
+-2UtjTxrt1Xzd-HPsLJ7mA,Butler,butler-brooklyn-2,4.2,238,2.0,302.61987037339037,Brooklyn,NY,Coffee & Tea,coffee,$$,0.3,Moderado,Muy Alta,Excelente
+-2UtjTxrt1Xzd-HPsLJ7mA,Butler,butler-brooklyn-2,4.2,238,2.0,302.61987037339037,Brooklyn,NY,Cafes,cafes,$$,0.3,Moderado,Muy Alta,Excelente
+JYNBy2r3LVhJbLHE1bASfg,The Smith,the-smith-new-york-3,3.9,2379,3.0,7407.693705858113,New York,NY,New American,newamerican,$$$,7.41,Caro,Muy Alta,Buena
+JYNBy2r3LVhJbLHE1bASfg,The Smith,the-smith-new-york-3,3.9,2379,3.0,7407.693705858113,New York,NY,Breakfast & Brunch,breakfast_brunch,$$$,7.41,Caro,Muy Alta,Buena
+JYNBy2r3LVhJbLHE1bASfg,The Smith,the-smith-new-york-3,3.9,2379,3.0,7407.693705858113,New York,NY,Cocktail Bars,cocktailbars,$$$,7.41,Caro,Muy Alta,Buena
+AudBWxeAr3zHr1ITrTcVpg,Izakaya Fuku,izakaya-fuku-jackson-heights,4.4,382,2.0,9601.82847134248,Jackson Heights,NY,Japanese,japanese,$$,9.6,Moderado,Muy Alta,Excelente
+Bn25orKr4DP_Onk3iS-QZw,Mắm,mắm-new-york-2,4.3,192,,1285.1923308283788,New York,NY,Vietnamese,vietnamese,,1.29,,Alta,Excelente
+px_JFayrqU1AruHwREkaXg,The Snail,the-snail-brooklyn,4.0,49,,4204.443793378345,Brooklyn,NY,American,tradamerican,,4.2,,Media,Buena
+px_JFayrqU1AruHwREkaXg,The Snail,the-snail-brooklyn,4.0,49,,4204.443793378345,Brooklyn,NY,Cocktail Bars,cocktailbars,,4.2,,Media,Buena
+px_JFayrqU1AruHwREkaXg,The Snail,the-snail-brooklyn,4.0,49,,4204.443793378345,Brooklyn,NY,Wine Bars,wine_bars,,4.2,,Media,Buena
+72FarxYcWbvPfHC5IitJKg,Lingo,lingo-brooklyn,4.5,140,,3971.8804330323374,Brooklyn,NY,New American,newamerican,,3.97,,Alta,Excelente
+72FarxYcWbvPfHC5IitJKg,Lingo,lingo-brooklyn,4.5,140,,3971.8804330323374,Brooklyn,NY,Japanese,japanese,,3.97,,Alta,Excelente
+OwDRIugcA4LkUuTRqpJsog,Naked Dog,naked-dog-brooklyn-2,4.5,305,2.0,4103.84435657372,Brooklyn,NY,Italian,italian,$$,4.1,Moderado,Muy Alta,Excelente
+OwDRIugcA4LkUuTRqpJsog,Naked Dog,naked-dog-brooklyn-2,4.5,305,2.0,4103.84435657372,Brooklyn,NY,Wine Bars,wine_bars,$$,4.1,Moderado,Muy Alta,Excelente
+OwDRIugcA4LkUuTRqpJsog,Naked Dog,naked-dog-brooklyn-2,4.5,305,2.0,4103.84435657372,Brooklyn,NY,Cocktail Bars,cocktailbars,$$,4.1,Moderado,Muy Alta,Excelente
+kHeakps7Gj8EaImiOYaX8g,Le French Diner,le-french-diner-new-york,4.4,210,2.0,1886.614599428656,New York,NY,French,french,$$,1.89,Moderado,Muy Alta,Excelente
+pWsx0QJsly5h1xDUwX5Okw,Musaek,musaek-new-york,4.8,10,,4625.552052993409,New York,NY,Korean,korean,,4.63,,Baja,Excelente
+pWsx0QJsly5h1xDUwX5Okw,Musaek,musaek-new-york,4.8,10,,4625.552052993409,New York,NY,Seafood,seafood,,4.63,,Baja,Excelente
+pWsx0QJsly5h1xDUwX5Okw,Musaek,musaek-new-york,4.8,10,,4625.552052993409,New York,NY,Cocktail Bars,cocktailbars,,4.63,,Baja,Excelente
+nzqNfNXjtB6bxp-UN7xXkA,Bao Bao Cafe,bao-bao-cafe-new-york-7,4.4,160,2.0,5442.4590695668,New York,NY,Asian Fusion,asianfusion,$$,5.44,Moderado,Alta,Excelente
+nzqNfNXjtB6bxp-UN7xXkA,Bao Bao Cafe,bao-bao-cafe-new-york-7,4.4,160,2.0,5442.4590695668,New York,NY,Noodles,noodles,$$,5.44,Moderado,Alta,Excelente
+nzqNfNXjtB6bxp-UN7xXkA,Bao Bao Cafe,bao-bao-cafe-new-york-7,4.4,160,2.0,5442.4590695668,New York,NY,Chinese,chinese,$$,5.44,Moderado,Alta,Excelente
+hGo9KArKThuOKxNbwmNpoA,Little Ruby's Cafe - Soho,little-rubys-cafe-soho-new-york,4.2,1746,2.0,1873.1233638192937,New York,NY,Burgers,burgers,$$,1.87,Moderado,Muy Alta,Excelente
+hGo9KArKThuOKxNbwmNpoA,Little Ruby's Cafe - Soho,little-rubys-cafe-soho-new-york,4.2,1746,2.0,1873.1233638192937,New York,NY,Coffee & Tea,coffee,$$,1.87,Moderado,Muy Alta,Excelente
+hGo9KArKThuOKxNbwmNpoA,Little Ruby's Cafe - Soho,little-rubys-cafe-soho-new-york,4.2,1746,2.0,1873.1233638192937,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,1.87,Moderado,Muy Alta,Excelente
+eOavcW0CTyYwbLxnWWtrIQ,Santi,santi-new-york-2,4.3,61,,6305.094797191025,New York,NY,Italian,italian,,6.31,,Alta,Excelente
+eOavcW0CTyYwbLxnWWtrIQ,Santi,santi-new-york-2,4.3,61,,6305.094797191025,New York,NY,Desserts,desserts,,6.31,,Alta,Excelente
+eOavcW0CTyYwbLxnWWtrIQ,Santi,santi-new-york-2,4.3,61,,6305.094797191025,New York,NY,Cocktail Bars,cocktailbars,,6.31,,Alta,Excelente
+S3ZAZrpakAUs8sVUb6ving,Little Kirin,little-kirin-new-york,4.7,277,2.0,2590.934261640774,New York,NY,Comfort Food,comfortfood,$$,2.59,Moderado,Muy Alta,Excelente
+S3ZAZrpakAUs8sVUb6ving,Little Kirin,little-kirin-new-york,4.7,277,2.0,2590.934261640774,New York,NY,Sandwiches,sandwiches,$$,2.59,Moderado,Muy Alta,Excelente
+S3ZAZrpakAUs8sVUb6ving,Little Kirin,little-kirin-new-york,4.7,277,2.0,2590.934261640774,New York,NY,Asian Fusion,asianfusion,$$,2.59,Moderado,Muy Alta,Excelente
+GjAHO7PA-3Sxg1lkGza4sQ,B & B,b-and-b-new-york-3,4.4,207,1.0,4488.817011971775,New York,NY,African,african,$,4.49,Económico,Muy Alta,Excelente
+GjAHO7PA-3Sxg1lkGza4sQ,B & B,b-and-b-new-york-3,4.4,207,1.0,4488.817011971775,New York,NY,Caribbean,caribbean,$,4.49,Económico,Muy Alta,Excelente
+GjAHO7PA-3Sxg1lkGza4sQ,B & B,b-and-b-new-york-3,4.4,207,1.0,4488.817011971775,New York,NY,American,tradamerican,$,4.49,Económico,Muy Alta,Excelente
+aK32R1M7WFHMz8k8wuztiQ,The Mary Lane,the-mary-lane-new-york,4.5,140,,3602.7539818404325,New York,NY,New American,newamerican,,3.6,,Alta,Excelente
+k0h9TL7QHusHy1mCmjUl-A,Little Ruby's Williamsburg,little-rubys-williamsburg-new-york,4.4,41,,3355.1527995243914,Williamsburg,NY,Breakfast & Brunch,breakfast_brunch,,3.36,,Media,Excelente
+k0h9TL7QHusHy1mCmjUl-A,Little Ruby's Williamsburg,little-rubys-williamsburg-new-york,4.4,41,,3355.1527995243914,Williamsburg,NY,Burgers,burgers,,3.36,,Media,Excelente
+k0h9TL7QHusHy1mCmjUl-A,Little Ruby's Williamsburg,little-rubys-williamsburg-new-york,4.4,41,,3355.1527995243914,Williamsburg,NY,Australian,australian,,3.36,,Media,Excelente
+E1el5ybKlOgybpvoknc40g,Coqodaq,coqodaq-new-york,3.8,487,4.0,3865.45712697753,New York,NY,Korean,korean,$$$$,3.87,Muy Caro,Muy Alta,Buena
+E1el5ybKlOgybpvoknc40g,Coqodaq,coqodaq-new-york,3.8,487,4.0,3865.45712697753,New York,NY,Chicken Wings,chicken_wings,$$$$,3.87,Muy Caro,Muy Alta,Buena
+E1el5ybKlOgybpvoknc40g,Coqodaq,coqodaq-new-york,3.8,487,4.0,3865.45712697753,New York,NY,Cocktail Bars,cocktailbars,$$$$,3.87,Muy Caro,Muy Alta,Buena
+Vna6s4-ULKx9wEAL0UvQew,Danny & Coop's,danny-and-coops-new-york,4.3,137,2.0,2645.4520685220778,New York,NY,Sandwiches,sandwiches,$$,2.65,Moderado,Alta,Excelente
+Vna6s4-ULKx9wEAL0UvQew,Danny & Coop's,danny-and-coops-new-york,4.3,137,2.0,2645.4520685220778,New York,NY,Food Trucks,foodtrucks,$$,2.65,Moderado,Alta,Excelente
+-R5CBTnY10kdVNNv0lbHnA,The Mayfly,the-mayfly-new-york,4.4,91,,1948.6650626367377,New York,NY,American,tradamerican,,1.95,,Alta,Excelente
+hKdvsbuQRtjajWYwjaoOQw,Tavern on the Green,tavern-on-the-green-new-york-7,3.6,2302,3.0,7542.791976582909,New York,NY,New American,newamerican,$$$,7.54,Caro,Muy Alta,Buena
+hKdvsbuQRtjajWYwjaoOQw,Tavern on the Green,tavern-on-the-green-new-york-7,3.6,2302,3.0,7542.791976582909,New York,NY,Cocktail Bars,cocktailbars,$$$,7.54,Caro,Muy Alta,Buena
+z5IMh69DbE7TJ5LFhw_qvQ,Ubani,ubani-new-york-2,4.5,146,2.0,2802.037023928572,New York,NY,Georgian,georgian,$$,2.8,Moderado,Alta,Excelente
+z5IMh69DbE7TJ5LFhw_qvQ,Ubani,ubani-new-york-2,4.5,146,2.0,2802.037023928572,New York,NY,Desserts,desserts,$$,2.8,Moderado,Alta,Excelente
+B55Ocx5RBWxo6AGSucYSIA,ilili NoMad,ilili-nomad-new-york-4,4.1,2921,3.0,4354.36100670007,New York,NY,Mediterranean,mediterranean,$$$,4.35,Caro,Muy Alta,Excelente
+B55Ocx5RBWxo6AGSucYSIA,ilili NoMad,ilili-nomad-new-york-4,4.1,2921,3.0,4354.36100670007,New York,NY,Lebanese,lebanese,$$$,4.35,Caro,Muy Alta,Excelente
+B55Ocx5RBWxo6AGSucYSIA,ilili NoMad,ilili-nomad-new-york-4,4.1,2921,3.0,4354.36100670007,New York,NY,Cocktail Bars,cocktailbars,$$$,4.35,Caro,Muy Alta,Excelente
+n9vGLAZhWiRGm-hWX6z7-A,Bunny,bunny-brooklyn,4.8,59,,4566.547405474418,Brooklyn,NY,Turkish,turkish,,4.57,,Alta,Excelente
+n9vGLAZhWiRGm-hWX6z7-A,Bunny,bunny-brooklyn,4.8,59,,4566.547405474418,Brooklyn,NY,German,german,,4.57,,Alta,Excelente
+qLLxS7RwNEjP_jq_KQrPfA,Traif,traif-brooklyn,4.4,2114,4.0,3036.8343313177033,Brooklyn,NY,New American,newamerican,$$$$,3.04,Muy Caro,Muy Alta,Excelente
+qLLxS7RwNEjP_jq_KQrPfA,Traif,traif-brooklyn,4.4,2114,4.0,3036.8343313177033,Brooklyn,NY,Tapas/Small Plates,tapasmallplates,$$$$,3.04,Muy Caro,Muy Alta,Excelente
+an8TuHRg0e3cgiAE705ZDA,Fornino,fornino-brooklyn-5,3.7,337,2.0,1534.7913241103947,Brooklyn,NY,Italian,italian,$$,1.53,Moderado,Muy Alta,Buena
+an8TuHRg0e3cgiAE705ZDA,Fornino,fornino-brooklyn-5,3.7,337,2.0,1534.7913241103947,Brooklyn,NY,Pizza,pizza,$$,1.53,Moderado,Muy Alta,Buena
+ATQDTQu3SsCetuG-byzOFg,Cafe Gitane,cafe-gitane-brooklyn,4.0,41,,1135.2991309090055,Brooklyn,NY,Moroccan,moroccan,,1.14,,Media,Buena
+ATQDTQu3SsCetuG-byzOFg,Cafe Gitane,cafe-gitane-brooklyn,4.0,41,,1135.2991309090055,Brooklyn,NY,French,french,,1.14,,Media,Buena
+ATQDTQu3SsCetuG-byzOFg,Cafe Gitane,cafe-gitane-brooklyn,4.0,41,,1135.2991309090055,Brooklyn,NY,Breakfast & Brunch,breakfast_brunch,,1.14,,Media,Buena
+3cC6UcOj_-FMXRBYlsXFzA,Two Hands,two-hands-new-york-4,3.8,433,2.0,1656.5166016863955,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,1.66,Moderado,Muy Alta,Buena
+3cC6UcOj_-FMXRBYlsXFzA,Two Hands,two-hands-new-york-4,3.8,433,2.0,1656.5166016863955,New York,NY,Australian,australian,$$,1.66,Moderado,Muy Alta,Buena
+3cC6UcOj_-FMXRBYlsXFzA,Two Hands,two-hands-new-york-4,3.8,433,2.0,1656.5166016863955,New York,NY,Cocktail Bars,cocktailbars,$$,1.66,Moderado,Muy Alta,Buena
+0vfOgeA35eFmaxMVIq3Oxw,Langan's,langans-new-york,4.8,56,,5943.2762243867755,New York,NY,Irish,irish,,5.94,,Alta,Excelente
+0vfOgeA35eFmaxMVIq3Oxw,Langan's,langans-new-york,4.8,56,,5943.2762243867755,New York,NY,Cocktail Bars,cocktailbars,,5.94,,Alta,Excelente
+0vfOgeA35eFmaxMVIq3Oxw,Langan's,langans-new-york,4.8,56,,5943.2762243867755,New York,NY,Steakhouses,steak,,5.94,,Alta,Excelente
+66T7rXIZvcVg7XicY6QObg,Oscar's Place,oscars-place-new-york-2,4.5,288,2.0,3098.7134946401493,New York,NY,Modern European,modern_european,$$,3.1,Moderado,Muy Alta,Excelente
+66T7rXIZvcVg7XicY6QObg,Oscar's Place,oscars-place-new-york-2,4.5,288,2.0,3098.7134946401493,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,3.1,Moderado,Muy Alta,Excelente
+66T7rXIZvcVg7XicY6QObg,Oscar's Place,oscars-place-new-york-2,4.5,288,2.0,3098.7134946401493,New York,NY,British,british,$$,3.1,Moderado,Muy Alta,Excelente
+bAmZzoqtc2QftmvQ2iE4BA,Café Chelsea,cafe-chelsea-new-york-5,3.8,219,,4314.740417258096,New York,NY,French,french,,4.31,,Muy Alta,Buena
+GG72AwlaBM90YdLvRJliFg,Dashi Okume,dashi-okume-brooklyn-2,4.4,79,,4031.486598310367,Brooklyn,NY,Japanese,japanese,,4.03,,Alta,Excelente
+LxQ_zZOXTIqI2l7b_lqHZQ,Sinsa,sinsa-new-york,4.5,42,,2451.084836684808,New York,NY,Korean,korean,,2.45,,Media,Excelente
+LxQ_zZOXTIqI2l7b_lqHZQ,Sinsa,sinsa-new-york,4.5,42,,2451.084836684808,New York,NY,American,tradamerican,,2.45,,Media,Excelente
+LxQ_zZOXTIqI2l7b_lqHZQ,Sinsa,sinsa-new-york,4.5,42,,2451.084836684808,New York,NY,Wine Bars,wine_bars,,2.45,,Media,Excelente
+FZpm4_fbd6P984foOUejWg,Jongro BBQ,jongro-bbq-new-york-3,4.2,2802,3.0,4715.277768913505,New York,NY,Korean,korean,$$$,4.72,Caro,Muy Alta,Excelente
+FZpm4_fbd6P984foOUejWg,Jongro BBQ,jongro-bbq-new-york-3,4.2,2802,3.0,4715.277768913505,New York,NY,Barbeque,bbq,$$$,4.72,Caro,Muy Alta,Excelente
+FZpm4_fbd6P984foOUejWg,Jongro BBQ,jongro-bbq-new-york-3,4.2,2802,3.0,4715.277768913505,New York,NY,Bars,bars,$$$,4.72,Caro,Muy Alta,Excelente
+bww5kCyq87GanHAjXJ-OVA,Rosticceria Evelina,rosticceria-evelina-brooklyn,4.6,35,,2640.7073622042753,Brooklyn,NY,Italian,italian,,2.64,,Media,Excelente
+bww5kCyq87GanHAjXJ-OVA,Rosticceria Evelina,rosticceria-evelina-brooklyn,4.6,35,,2640.7073622042753,Brooklyn,NY,Pizza,pizza,,2.64,,Media,Excelente
+bww5kCyq87GanHAjXJ-OVA,Rosticceria Evelina,rosticceria-evelina-brooklyn,4.6,35,,2640.7073622042753,Brooklyn,NY,Breakfast & Brunch,breakfast_brunch,,2.64,,Media,Excelente
+vNThH1YBC0OjgzEx_AJvMw,El Pingüino,el-pingüino-brooklyn,4.4,53,,3966.9631052130267,Brooklyn,NY,Spanish,spanish,,3.97,,Alta,Excelente
+vNThH1YBC0OjgzEx_AJvMw,El Pingüino,el-pingüino-brooklyn,4.4,53,,3966.9631052130267,Brooklyn,NY,Seafood,seafood,,3.97,,Alta,Excelente
+vNThH1YBC0OjgzEx_AJvMw,El Pingüino,el-pingüino-brooklyn,4.4,53,,3966.9631052130267,Brooklyn,NY,Bars,bars,,3.97,,Alta,Excelente
+wve8fP5lc3jyfhMI7uu4yw,The Mermaid Inn - Chelsea,the-mermaid-inn-chelsea-new-york,4.4,205,3.0,4808.490877810949,New York,NY,Seafood,seafood,$$$,4.81,Caro,Muy Alta,Excelente
+wve8fP5lc3jyfhMI7uu4yw,The Mermaid Inn - Chelsea,the-mermaid-inn-chelsea-new-york,4.4,205,3.0,4808.490877810949,New York,NY,New American,newamerican,$$$,4.81,Caro,Muy Alta,Excelente
+wve8fP5lc3jyfhMI7uu4yw,The Mermaid Inn - Chelsea,the-mermaid-inn-chelsea-new-york,4.4,205,3.0,4808.490877810949,New York,NY,Cocktail Bars,cocktailbars,$$$,4.81,Caro,Muy Alta,Excelente
+nnMEtKLL0lyaXyXACRkVEQ,no. 7,no-7-brooklyn-3,4.5,29,,3729.881871501306,Brooklyn,NY,New American,newamerican,,3.73,,Media,Excelente
+o15fvJvaQATmCzDCPGUPiA,Hellbender,hellbender-queens,4.2,87,,7833.662563657822,Queens,NY,Mexican,mexican,,7.83,,Alta,Excelente
+o15fvJvaQATmCzDCPGUPiA,Hellbender,hellbender-queens,4.2,87,,7833.662563657822,Queens,NY,Cocktail Bars,cocktailbars,,7.83,,Alta,Excelente
+o15fvJvaQATmCzDCPGUPiA,Hellbender,hellbender-queens,4.2,87,,7833.662563657822,Queens,NY,Salad,salad,,7.83,,Alta,Excelente
+mK-Mnbf5bCk5Of6_yZt3jg,Floral 繁花,floral-繁花-new-york,4.1,14,,2640.873371214215,New York,NY,Chinese,chinese,,2.64,,Media,Excelente
+nHMDOIX32dGbfpuNUwsLNQ,AlMar,almar-brooklyn-2,3.9,525,2.0,535.3684445640382,Brooklyn,NY,Italian,italian,$$,0.54,Moderado,Muy Alta,Buena
+nHMDOIX32dGbfpuNUwsLNQ,AlMar,almar-brooklyn-2,3.9,525,2.0,535.3684445640382,Brooklyn,NY,Breakfast & Brunch,breakfast_brunch,$$,0.54,Moderado,Muy Alta,Buena
+nHMDOIX32dGbfpuNUwsLNQ,AlMar,almar-brooklyn-2,3.9,525,2.0,535.3684445640382,Brooklyn,NY,Cocktail Bars,cocktailbars,$$,0.54,Moderado,Muy Alta,Buena
+W_dIH72QFPiBcnUkFg29hg,Bananas,bananas-new-york-3,4.4,36,,2753.608783009725,New York,NY,New American,newamerican,,2.75,,Media,Excelente
+W_dIH72QFPiBcnUkFg29hg,Bananas,bananas-new-york-3,4.4,36,,2753.608783009725,New York,NY,Asian Fusion,asianfusion,,2.75,,Media,Excelente
+O1fUmxt3kbV-rnyjBtzAfw,THEP Thai Restaurant,thep-thai-restaurant-new-york-5,4.5,3459,3.0,7893.531804274394,New York,NY,Thai,thai,$$$,7.89,Caro,Muy Alta,Excelente
+O1fUmxt3kbV-rnyjBtzAfw,THEP Thai Restaurant,thep-thai-restaurant-new-york-5,4.5,3459,3.0,7893.531804274394,New York,NY,Noodles,noodles,$$$,7.89,Caro,Muy Alta,Excelente
+O1fUmxt3kbV-rnyjBtzAfw,THEP Thai Restaurant,thep-thai-restaurant-new-york-5,4.5,3459,3.0,7893.531804274394,New York,NY,Asian Fusion,asianfusion,$$$,7.89,Caro,Muy Alta,Excelente
+NU_bgtavUAmLOPpC2cjkjw,Bjork Cafe & Bistro,bjork-cafe-and-bistro-new-york,4.4,40,,5028.3926844162015,New York,NY,Salad,salad,,5.03,,Media,Excelente
+NU_bgtavUAmLOPpC2cjkjw,Bjork Cafe & Bistro,bjork-cafe-and-bistro-new-york,4.4,40,,5028.3926844162015,New York,NY,Cafes,cafes,,5.03,,Media,Excelente
+NU_bgtavUAmLOPpC2cjkjw,Bjork Cafe & Bistro,bjork-cafe-and-bistro-new-york,4.4,40,,5028.3926844162015,New York,NY,Scandinavian,scandinavian,,5.03,,Media,Excelente
+pfmAcS-g6SiNG0KlLvrqnA,Beauty & Essex,beauty-and-essex-new-york-city,4.0,4047,3.0,1769.2978508996712,New York City,NY,New American,newamerican,$$$,1.77,Caro,Muy Alta,Buena
+OwV-MtDBC2H08rVcBqP2mA,Pio Pio 8,pio-pio-8-new-york-5,4.0,2732,2.0,6111.428708175797,New York,NY,Latin American,latin,$$,6.11,Moderado,Muy Alta,Buena
+OwV-MtDBC2H08rVcBqP2mA,Pio Pio 8,pio-pio-8-new-york-5,4.0,2732,2.0,6111.428708175797,New York,NY,Peruvian,peruvian,$$,6.11,Moderado,Muy Alta,Buena
+3Rj3TjPXTf7cKLldCDoGhg,Nako,nako-brooklyn-2,4.4,19,,1424.4826373926912,Brooklyn,NY,Coffee & Tea,coffee,,1.42,,Media,Excelente
+3Rj3TjPXTf7cKLldCDoGhg,Nako,nako-brooklyn-2,4.4,19,,1424.4826373926912,Brooklyn,NY,"Beer, Wine & Spirits",beer_and_wine,,1.42,,Media,Excelente
+3Rj3TjPXTf7cKLldCDoGhg,Nako,nako-brooklyn-2,4.4,19,,1424.4826373926912,Brooklyn,NY,Sandwiches,sandwiches,,1.42,,Media,Excelente
+5mOzZ17qU_8ijlP54Q206Q,Safari,safari-new-york,4.4,263,2.0,11138.952478297555,New York,NY,Somali,somali,$$,11.14,Moderado,Muy Alta,Excelente
+5mOzZ17qU_8ijlP54Q206Q,Safari,safari-new-york,4.4,263,2.0,11138.952478297555,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,11.14,Moderado,Muy Alta,Excelente
+5mOzZ17qU_8ijlP54Q206Q,Safari,safari-new-york,4.4,263,2.0,11138.952478297555,New York,NY,Juice Bars & Smoothies,juicebars,$$,11.14,Moderado,Muy Alta,Excelente
+TNJpskGz5bw20s23gwbGVQ,Beepublic,beepublic-brooklyn-2,4.3,35,,763.1753765640917,Brooklyn,NY,Cafes,cafes,,0.76,,Media,Excelente
+TNJpskGz5bw20s23gwbGVQ,Beepublic,beepublic-brooklyn-2,4.3,35,,763.1753765640917,Brooklyn,NY,Coffee & Tea,coffee,,0.76,,Media,Excelente
+TNJpskGz5bw20s23gwbGVQ,Beepublic,beepublic-brooklyn-2,4.3,35,,763.1753765640917,Brooklyn,NY,Breakfast & Brunch,breakfast_brunch,,0.76,,Media,Excelente
+lHGQM__w1x5Dxiq3aRPCTQ,White Horse Tavern - Financial District,white-horse-tavern-financial-district-new-york-2,4.0,492,2.0,1541.230680162361,New York,NY,Pubs,pubs,$$,1.54,Moderado,Muy Alta,Buena
+lHGQM__w1x5Dxiq3aRPCTQ,White Horse Tavern - Financial District,white-horse-tavern-financial-district-new-york-2,4.0,492,2.0,1541.230680162361,New York,NY,Burgers,burgers,$$,1.54,Moderado,Muy Alta,Buena
+lHGQM__w1x5Dxiq3aRPCTQ,White Horse Tavern - Financial District,white-horse-tavern-financial-district-new-york-2,4.0,492,2.0,1541.230680162361,New York,NY,Venues & Event Spaces,venues,$$,1.54,Moderado,Muy Alta,Buena
+fnAkyr2UmzkwaLnQvnjLHg,Ayat,ayat-brooklyn-3,3.9,44,,5813.029916060078,Brooklyn,NY,Comfort Food,comfortfood,,5.81,,Media,Buena
+fnAkyr2UmzkwaLnQvnjLHg,Ayat,ayat-brooklyn-3,3.9,44,,5813.029916060078,Brooklyn,NY,Soul Food,soulfood,,5.81,,Media,Buena
+HxeXtA66KSkMU7nDSI8xLg,Cheeseboat,cheeseboat-new-york-2,4.5,150,,6503.476034873548,New York,NY,Georgian,georgian,,6.5,,Alta,Excelente
+moaPtBNbQ5VNu2Z0ilCVGQ,Walter's,walters-brooklyn,4.0,682,2.0,2525.475573301653,Brooklyn,NY,New American,newamerican,$$,2.53,Moderado,Muy Alta,Buena
+moaPtBNbQ5VNu2Z0ilCVGQ,Walter's,walters-brooklyn,4.0,682,2.0,2525.475573301653,Brooklyn,NY,Cocktail Bars,cocktailbars,$$,2.53,Moderado,Muy Alta,Buena
+cT48RskMO_o35Ua0tlifyQ,Heno Heno,heno-heno-new-york-2,4.3,226,,6122.868047932981,New York,NY,Izakaya,izakaya,,6.12,,Muy Alta,Excelente
+cT48RskMO_o35Ua0tlifyQ,Heno Heno,heno-heno-new-york-2,4.3,226,,6122.868047932981,New York,NY,Sushi Bars,sushi,,6.12,,Muy Alta,Excelente
+cT48RskMO_o35Ua0tlifyQ,Heno Heno,heno-heno-new-york-2,4.3,226,,6122.868047932981,New York,NY,Bars,bars,,6.12,,Muy Alta,Excelente
+diiUjS6uHvbQRoiWOGKXsA,Nami Nori,nami-nori-brooklyn,4.4,236,3.0,3804.4957769470975,Brooklyn,NY,Sushi Bars,sushi,$$$,3.8,Caro,Muy Alta,Excelente
+diiUjS6uHvbQRoiWOGKXsA,Nami Nori,nami-nori-brooklyn,4.4,236,3.0,3804.4957769470975,Brooklyn,NY,Japanese,japanese,$$$,3.8,Caro,Muy Alta,Excelente
+diiUjS6uHvbQRoiWOGKXsA,Nami Nori,nami-nori-brooklyn,4.4,236,3.0,3804.4957769470975,Brooklyn,NY,Gluten-Free,gluten_free,$$$,3.8,Caro,Muy Alta,Excelente
+fX_E2J6LqK6u77zNa8xyJQ,JUA,jua-new-york,4.7,488,4.0,3836.3487441854204,New York,NY,Korean,korean,$$$$,3.84,Muy Caro,Muy Alta,Excelente
+6YehBdKHcLDsvaewhcEjFQ,Hey Yuet,hey-yuet-new-york,4.4,330,2.0,4628.170292404313,New York,NY,Dim Sum,dimsum,$$,4.63,Moderado,Muy Alta,Excelente
+6YehBdKHcLDsvaewhcEjFQ,Hey Yuet,hey-yuet-new-york,4.4,330,2.0,4628.170292404313,New York,NY,Cantonese,cantonese,$$,4.63,Moderado,Muy Alta,Excelente
+1XK53gaHMFQIA4VW3B6k1Q,Abaita,abaita-new-york,4.3,155,,5870.69406242644,New York,NY,Mediterranean,mediterranean,,5.87,,Alta,Excelente
+1XK53gaHMFQIA4VW3B6k1Q,Abaita,abaita-new-york,4.3,155,,5870.69406242644,New York,NY,Kosher,kosher,,5.87,,Alta,Excelente
+1XK53gaHMFQIA4VW3B6k1Q,Abaita,abaita-new-york,4.3,155,,5870.69406242644,New York,NY,Pizza,pizza,,5.87,,Alta,Excelente
+vDvniKCReJn2Qe3PucXxSA,Chatti by Regi Mathew,chatti-by-regi-mathew-new-york,4.1,85,,5345.846978869447,New York,NY,Indian,indpak,,5.35,,Alta,Excelente
+Qx01ny6b5PIBJlvI5mhjCA,19 Cleveland,19-cleveland-new-york,4.3,416,2.0,1809.2057880798604,New York,NY,Mediterranean,mediterranean,$$,1.81,Moderado,Muy Alta,Excelente
+quTCBKTDcP2MWRM8jqiAQg,Genesis House,genesis-house-new-york-5,4.2,185,,4164.374132088647,New York,NY,Korean,korean,,4.16,,Alta,Excelente
+OfKH43VSRWrrv35jC9upAA,Park Ave Kitchen by David Burke,park-ave-kitchen-by-david-burke-new-york,4.3,101,,5797.284516139186,New York,NY,New American,newamerican,,5.8,,Alta,Excelente
+OfKH43VSRWrrv35jC9upAA,Park Ave Kitchen by David Burke,park-ave-kitchen-by-david-burke-new-york,4.3,101,,5797.284516139186,New York,NY,Breakfast & Brunch,breakfast_brunch,,5.8,,Alta,Excelente
+Zc7Jbuwe3XO-EaVXIh_TYQ,Banter,banter-new-york,4.3,751,2.0,2553.1546170405695,New York,NY,Breakfast & Brunch,breakfast_brunch,$$,2.55,Moderado,Muy Alta,Excelente
+Zc7Jbuwe3XO-EaVXIh_TYQ,Banter,banter-new-york,4.3,751,2.0,2553.1546170405695,New York,NY,Coffee & Tea,coffee,$$,2.55,Moderado,Muy Alta,Excelente
+Zc7Jbuwe3XO-EaVXIh_TYQ,Banter,banter-new-york,4.3,751,2.0,2553.1546170405695,New York,NY,Sandwiches,sandwiches,$$,2.55,Moderado,Muy Alta,Excelente
+E9NMNWvV70HV5gB369N0EA,Nerai,nerai-new-york,4.4,749,3.0,6340.744126057438,New York,NY,Greek,greek,$$$,6.34,Caro,Muy Alta,Excelente
+E9NMNWvV70HV5gB369N0EA,Nerai,nerai-new-york,4.4,749,3.0,6340.744126057438,New York,NY,Seafood,seafood,$$$,6.34,Caro,Muy Alta,Excelente
+E9NMNWvV70HV5gB369N0EA,Nerai,nerai-new-york,4.4,749,3.0,6340.744126057438,New York,NY,Mediterranean,mediterranean,$$$,6.34,Caro,Muy Alta,Excelente
+BBPiBgyMmLX5RzaKCB0AeQ,Llama Inn,llama-inn-brooklyn,3.8,790,3.0,3883.4362020810318,Brooklyn,NY,Peruvian,peruvian,$$$,3.88,Caro,Muy Alta,Buena
+BBPiBgyMmLX5RzaKCB0AeQ,Llama Inn,llama-inn-brooklyn,3.8,790,3.0,3883.4362020810318,Brooklyn,NY,Bars,bars,$$$,3.88,Caro,Muy Alta,Buena
+bnDfFdiCcPzhuNWUJORvLQ,Noodle Village,noodle-village-new-york-7,3.9,1554,2.0,1229.7280334419543,New York,NY,Chinese,chinese,$$,1.23,Moderado,Muy Alta,Buena
+bnDfFdiCcPzhuNWUJORvLQ,Noodle Village,noodle-village-new-york-7,3.9,1554,2.0,1229.7280334419543,New York,NY,Noodles,noodles,$$,1.23,Moderado,Muy Alta,Buena
+HWf1Y00FrxAVMJXrlRYdhw,Isla & Co. - Midtown,isla-and-co-new-york-3,4.2,211,,5235.042044650347,New York,NY,Australian,australian,,5.24,,Muy Alta,Excelente
+HWf1Y00FrxAVMJXrlRYdhw,Isla & Co. - Midtown,isla-and-co-new-york-3,4.2,211,,5235.042044650347,New York,NY,Cocktail Bars,cocktailbars,,5.24,,Muy Alta,Excelente
+HWf1Y00FrxAVMJXrlRYdhw,Isla & Co. - Midtown,isla-and-co-new-york-3,4.2,211,,5235.042044650347,New York,NY,Seafood,seafood,,5.24,,Muy Alta,Excelente
+m7n9yZ6VZeRknKuLqb38ug,Nenes Taqueria,nenes-taqueria-brooklyn,4.4,169,,3183.66534574331,Brooklyn,NY,Mexican,mexican,,3.18,,Alta,Excelente
+2ggi1luerd3Mf_C82JvCYg,Grimaldi's Pizzeria,grimaldis-pizzeria-brooklyn-4,3.6,5129,2.0,333.7109257802828,Brooklyn,NY,Pizza,pizza,$$,0.33,Moderado,Muy Alta,Buena
+2ggi1luerd3Mf_C82JvCYg,Grimaldi's Pizzeria,grimaldis-pizzeria-brooklyn-4,3.6,5129,2.0,333.7109257802828,Brooklyn,NY,Desserts,desserts,$$,0.33,Moderado,Muy Alta,Buena
+2ggi1luerd3Mf_C82JvCYg,Grimaldi's Pizzeria,grimaldis-pizzeria-brooklyn-4,3.6,5129,2.0,333.7109257802828,Brooklyn,NY,"Beer, Wine & Spirits",beer_and_wine,$$,0.33,Moderado,Muy Alta,Buena
+mRhXYcvIEp6DCD_5O3jVvA,Terra Mediterrania,terra-mediterrania-new-york-2,4.3,86,,3948.013470357763,New York,NY,Mediterranean,mediterranean,,3.95,,Alta,Excelente
+iI9p9P8SvfZGXvlP4qDx1w,Layla,layla-brooklyn-4,4.3,30,,2752.598989720237,Brooklyn,NY,Cocktail Bars,cocktailbars,,2.75,,Media,Excelente
+iI9p9P8SvfZGXvlP4qDx1w,Layla,layla-brooklyn-4,4.3,30,,2752.598989720237,Brooklyn,NY,Desserts,desserts,,2.75,,Media,Excelente
+iI9p9P8SvfZGXvlP4qDx1w,Layla,layla-brooklyn-4,4.3,30,,2752.598989720237,Brooklyn,NY,Seafood,seafood,,2.75,,Media,Excelente
